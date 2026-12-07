@@ -1,0 +1,885 @@
+{"pairID":1,"good_item":"Þeim líður alltaf vel þegar sólin skín.","bad_item":"Þeir líður alltaf vel þegar sólin skín.","category":"subject_case","subcategory":null}
+{"pairID":2,"good_item":"Þeim líður alltaf vel þegar sólin skín.","bad_item":"Þá líður alltaf vel þegar sólin skín.","category":"subject_case","subcategory":null}
+{"pairID":3,"good_item":"Þeim líður alltaf vel þegar sólin skín.","bad_item":"Þeirra líður alltaf vel þegar sólin skín.","category":"subject_case","subcategory":null}
+{"pairID":4,"good_item":"Krökkunum gremst að fá ekki að fara út að leika.","bad_item":"Krakkarnir gremst að fá ekki að fara út að leika.","category":"subject_case","subcategory":null}
+{"pairID":5,"good_item":"Krökkunum gremst að fá ekki að fara út að leika.","bad_item":"Krakkana gremst að fá ekki að fara út að leika.","category":"subject_case","subcategory":null}
+{"pairID":6,"good_item":"Krökkunum gremst að fá ekki að fara út að leika.","bad_item":"Krakkanna gremst að fá ekki að fara út að leika.","category":"subject_case","subcategory":null}
+{"pairID":7,"good_item":"Nemandanum var hjálpað í prófinu.","bad_item":"Nemandinn var hjálpað í prófinu.","category":"subject_case","subcategory":null}
+{"pairID":8,"good_item":"Nemandanum var hjálpað í prófinu.","bad_item":"Nemandann var hjálpað í prófinu.","category":"subject_case","subcategory":null}
+{"pairID":9,"good_item":"Nemandanum var hjálpað í prófinu.","bad_item":"Nemandans var hjálpað í prófinu.","category":"subject_case","subcategory":null}
+{"pairID":10,"good_item":"Henni finnst leiðinlegt að horfa á fótbolta.","bad_item":"Hún finnst leiðinlegt að horfa á fótbolta.","category":"subject_case","subcategory":null}
+{"pairID":11,"good_item":"Henni finnst leiðinlegt að horfa á fótbolta.","bad_item":"Hana finnst leiðinlegt að horfa á fótbolta.","category":"subject_case","subcategory":null}
+{"pairID":12,"good_item":"Henni finnst leiðinlegt að horfa á fótbolta.","bad_item":"Hennar finnst leiðinlegt að horfa á fótbolta.","category":"subject_case","subcategory":null}
+{"pairID":13,"good_item":"Mér virðist loksins vera að batna.","bad_item":"Ég virðist loksins vera að batna.","category":"subject_case","subcategory":null}
+{"pairID":14,"good_item":"Mér virðist loksins vera að batna.","bad_item":"Mig virðist loksins vera að batna.","category":"subject_case","subcategory":null}
+{"pairID":15,"good_item":"Mér virðist loksins vera að batna.","bad_item":"Mín virðist loksins vera að batna.","category":"subject_case","subcategory":null}
+{"pairID":16,"good_item":"Hestinum gæti blætt út ef ekkert verður að gert.","bad_item":"Hesturinn gæti blætt út ef ekkert verður að gert.","category":"subject_case","subcategory":null}
+{"pairID":17,"good_item":"Hestinum gæti blætt út ef ekkert verður að gert.","bad_item":"Hestinn gæti blætt út ef ekkert verður að gert.","category":"subject_case","subcategory":null}
+{"pairID":18,"good_item":"Hestinum gæti blætt út ef ekkert verður að gert.","bad_item":"Hestsins gæti blætt út ef ekkert verður að gert.","category":"subject_case","subcategory":null}
+{"pairID":19,"good_item":"Vinnustaðnum áskotnaðist forláta kaffivél fyrir tilviljun.","bad_item":"Vinnustaðurinn áskotnaðist forláta kaffivél fyrir tilviljun.","category":"subject_case","subcategory":null}
+{"pairID":20,"good_item":"Vinnustaðnum áskotnaðist forláta kaffivél fyrir tilviljun.","bad_item":"Vinnustaðinn áskotnaðist forláta kaffivél fyrir tilviljun.","category":"subject_case","subcategory":null}
+{"pairID":21,"good_item":"Vinnustaðnum áskotnaðist forláta kaffivél fyrir tilviljun.","bad_item":"Vinnustaðarins áskotnaðist forláta kaffivél fyrir tilviljun.","category":"subject_case","subcategory":null}
+{"pairID":22,"good_item":"Sendiherrafrúnni barst bréfið örlítið of seint.","bad_item":"Sendiherrafrúin barst bréfið örlítið of seint.","category":"subject_case","subcategory":null}
+{"pairID":23,"good_item":"Sendiherrafrúnni barst bréfið örlítið of seint.","bad_item":"Sendiherrafrúna barst bréfið örlítið of seint.","category":"subject_case","subcategory":null}
+{"pairID":24,"good_item":"Sendiherrafrúnni barst bréfið örlítið of seint.","bad_item":"Sendiherrafrúnnar barst bréfið örlítið of seint.","category":"subject_case","subcategory":null}
+{"pairID":25,"good_item":"Kennaranum hefur greinilega förlast undanfarin ár.","bad_item":"Kennarinn hefur greinilega förlast undanfarin ár.","category":"subject_case","subcategory":null}
+{"pairID":26,"good_item":"Kennaranum hefur greinilega förlast undanfarin ár.","bad_item":"Kennarann hefur greinilega förlast undanfarin ár.","category":"subject_case","subcategory":null}
+{"pairID":27,"good_item":"Kennaranum hefur greinilega förlast undanfarin ár.","bad_item":"Kennarans hefur greinilega förlast undanfarin ár.","category":"subject_case","subcategory":null}
+{"pairID":28,"good_item":"Fönninni kyngdi hreinlega niður alla aðventuna.","bad_item":"Fönnin kyngdi hreinlega niður alla aðventuna.","category":"subject_case","subcategory":null}
+{"pairID":29,"good_item":"Fönninni kyngdi hreinlega niður alla aðventuna.","bad_item":"Fönnina kyngdi hreinlega niður alla aðventuna.","category":"subject_case","subcategory":null}
+{"pairID":30,"good_item":"Fönninni kyngdi hreinlega niður alla aðventuna.","bad_item":"Fannarinnar kyngdi hreinlega niður alla aðventuna.","category":"subject_case","subcategory":null}
+{"pairID":31,"good_item":"Herði blöskraði hegðun hennar á ballinu.","bad_item":"Hörður blöskraði hegðun hennar á ballinu.","category":"subject_case","subcategory":null}
+{"pairID":32,"good_item":"Herði blöskraði hegðun hennar á ballinu.","bad_item":"Hörð blöskraði hegðun hennar á ballinu.","category":"subject_case","subcategory":null}
+{"pairID":33,"good_item":"Herði blöskraði hegðun hennar á ballinu.","bad_item":"Harðar blöskraði hegðun hennar á ballinu.","category":"subject_case","subcategory":null}
+{"pairID":34,"good_item":"Sárnaði þér mjög að fá ekki að vita af þessu?","bad_item":"Sárnaði þú mjög að fá ekki að vita af þessu?","category":"subject_case","subcategory":null}
+{"pairID":35,"good_item":"Sárnaði þér mjög að fá ekki að vita af þessu?","bad_item":"Sárnaði þig mjög að fá ekki að vita af þessu?","category":"subject_case","subcategory":null}
+{"pairID":36,"good_item":"Sárnaði þér mjög að fá ekki að vita af þessu?","bad_item":"Sárnaði þín mjög að fá ekki að vita af þessu?","category":"subject_case","subcategory":null}
+{"pairID":37,"good_item":"Strákunum kom saman um að Margeir mætti vera með í hópnum.","bad_item":"Strákarnir kom saman um að Margeir mætti vera með í hópnum.","category":"subject_case","subcategory":null}
+{"pairID":38,"good_item":"Strákunum kom saman um að Margeir mætti vera með í hópnum.","bad_item":"Strákana kom saman um að Margeir mætti vera með í hópnum.","category":"subject_case","subcategory":null}
+{"pairID":39,"good_item":"Strákunum kom saman um að Margeir mætti vera með í hópnum.","bad_item":"Strákanna kom saman um að Margeir mætti vera með í hópnum.","category":"subject_case","subcategory":null}
+{"pairID":40,"good_item":"Sýningunni lauk ekki fyrr en allir voru orðnir verulega þreyttir.","bad_item":"Sýningin lauk ekki fyrr en allir voru orðnir verulega þreyttir.","category":"subject_case","subcategory":null}
+{"pairID":41,"good_item":"Sýningunni lauk ekki fyrr en allir voru orðnir verulega þreyttir.","bad_item":"Sýninguna lauk ekki fyrr en allir voru orðnir verulega þreyttir.","category":"subject_case","subcategory":null}
+{"pairID":42,"good_item":"Sýningunni lauk ekki fyrr en allir voru orðnir verulega þreyttir.","bad_item":"Sýningunnar lauk ekki fyrr en allir voru orðnir verulega þreyttir.","category":"subject_case","subcategory":null}
+{"pairID":43,"good_item":"Kettinum leið greinilega betur eftir að þau hleyptu honum inn.","bad_item":"Kötturinn leið greinilega betur eftir að þau hleyptu honum inn.","category":"subject_case","subcategory":null}
+{"pairID":44,"good_item":"Kettinum leið greinilega betur eftir að þau hleyptu honum inn.","bad_item":"Köttinn leið greinilega betur eftir að þau hleyptu honum inn.","category":"subject_case","subcategory":null}
+{"pairID":45,"good_item":"Kettinum leið greinilega betur eftir að þau hleyptu honum inn.","bad_item":"Kattarins leið greinilega betur eftir að þau hleyptu honum inn.","category":"subject_case","subcategory":null}
+{"pairID":46,"good_item":"Flöskunni hafði skolað upp á land hinum megin í firðinum.","bad_item":"Flaskan hafði skolað upp á land hinum megin í firðinum.","category":"subject_case","subcategory":null}
+{"pairID":47,"good_item":"Flöskunni hafði skolað upp á land hinum megin í firðinum.","bad_item":"Flöskuna hafði skolað upp á land hinum megin í firðinum.","category":"subject_case","subcategory":null}
+{"pairID":48,"good_item":"Flöskunni hafði skolað upp á land hinum megin í firðinum.","bad_item":"Flöskunnar hafði skolað upp á land hinum megin í firðinum.","category":"subject_case","subcategory":null}
+{"pairID":49,"good_item":"Sigurði þótti prófið hafa verið í meira lagi ósanngjarnt.","bad_item":"Sigurður þótti prófið hafa verið í meira lagi ósanngjarnt.","category":"subject_case","subcategory":null}
+{"pairID":50,"good_item":"Sigurði þótti prófið hafa verið í meira lagi ósanngjarnt.","bad_item":"Sigurð þótti prófið hafa verið í meira lagi ósanngjarnt.","category":"subject_case","subcategory":null}
+{"pairID":51,"good_item":"Sigurði þótti prófið hafa verið í meira lagi ósanngjarnt.","bad_item":"Sigurðar þótti prófið hafa verið í meira lagi ósanngjarnt.","category":"subject_case","subcategory":null}
+{"pairID":52,"good_item":"Hundinum líkaði greinilega mjög vel við nýja barnið á heimilinu.","bad_item":"Hundurinn líkaði greinilega mjög vel við nýja barnið á heimilinu.","category":"subject_case","subcategory":null}
+{"pairID":53,"good_item":"Hundinum líkaði greinilega mjög vel við nýja barnið á heimilinu.","bad_item":"Hundinn líkaði greinilega mjög vel við nýja barnið á heimilinu.","category":"subject_case","subcategory":null}
+{"pairID":54,"good_item":"Hundinum líkaði greinilega mjög vel við nýja barnið á heimilinu.","bad_item":"Hundsins líkaði greinilega mjög vel við nýja barnið á heimilinu.","category":"subject_case","subcategory":null}
+{"pairID":55,"good_item":"Öllum létti mjög við að heyra þetta.","bad_item":"Allir létti mjög við að heyra þetta.","category":"subject_case","subcategory":null}
+{"pairID":56,"good_item":"Öllum létti mjög við að heyra þetta.","bad_item":"Alla létti mjög við að heyra þetta.","category":"subject_case","subcategory":null}
+{"pairID":57,"good_item":"Öllum létti mjög við að heyra þetta.","bad_item":"Allra létti mjög við að heyra þetta.","category":"subject_case","subcategory":null}
+{"pairID":58,"good_item":"Gítarleikaranum hafði farið nokkuð fram frá því á síðustu æfingu.","bad_item":"Gítarleikarinn hafði farið nokkuð fram frá því á síðustu æfingu.","category":"subject_case","subcategory":null}
+{"pairID":59,"good_item":"Gítarleikaranum hafði farið nokkuð fram frá því á síðustu æfingu.","bad_item":"Gítarleikarann hafði farið nokkuð fram frá því á síðustu æfingu.","category":"subject_case","subcategory":null}
+{"pairID":60,"good_item":"Gítarleikaranum hafði farið nokkuð fram frá því á síðustu æfingu.","bad_item":"Gítarleikarans hafði farið nokkuð fram frá því á síðustu æfingu.","category":"subject_case","subcategory":null}
+{"pairID":61,"good_item":"Prinsessunni lá mikið á þar sem hún þurfti að komast í höllina í tæka tíð.","bad_item":"Prinsessan lá mikið á þar sem hún þurfti að komast í höllina í tæka tíð.","category":"subject_case","subcategory":null}
+{"pairID":62,"good_item":"Prinsessunni lá mikið á þar sem hún þurfti að komast í höllina í tæka tíð.","bad_item":"Prinsessuna lá mikið á þar sem hún þurfti að komast í höllina í tæka tíð.","category":"subject_case","subcategory":null}
+{"pairID":63,"good_item":"Prinsessunni lá mikið á þar sem hún þurfti að komast í höllina í tæka tíð.","bad_item":"Prinsessunnar lá mikið á þar sem hún þurfti að komast í höllina í tæka tíð.","category":"subject_case","subcategory":null}
+{"pairID":64,"good_item":"Yfirmanninum ofbauð víst hegðun hans.","bad_item":"Yfirmaðurinn ofbauð víst hegðun hans.","category":"subject_case","subcategory":null}
+{"pairID":65,"good_item":"Yfirmanninum ofbauð víst hegðun hans.","bad_item":"Yfirmanninn ofbauð víst hegðun hans.","category":"subject_case","subcategory":null}
+{"pairID":66,"good_item":"Yfirmanninum ofbauð víst hegðun hans.","bad_item":"Yfirmannsins ofbauð víst hegðun hans.","category":"subject_case","subcategory":null}
+{"pairID":67,"good_item":"Kaffibollanum hvolfdi þá yfir allt skrifborðið!","bad_item":"Kaffibollinn hvolfdi þá yfir allt skrifborðið!","category":"subject_case","subcategory":null}
+{"pairID":68,"good_item":"Kaffibollanum hvolfdi þá yfir allt skrifborðið!","bad_item":"Kaffibollann hvolfdi þá yfir allt skrifborðið!","category":"subject_case","subcategory":null}
+{"pairID":69,"good_item":"Kaffibollanum hvolfdi þá yfir allt skrifborðið!","bad_item":"Kaffibollans hvolfdi þá yfir allt skrifborðið!","category":"subject_case","subcategory":null}
+{"pairID":70,"good_item":"Tölvunni getur nefnilega skjátlast eins og öðrum.","bad_item":"Tölvan getur nefnilega skjátlast eins og öðrum.","category":"subject_case","subcategory":null}
+{"pairID":71,"good_item":"Tölvunni getur nefnilega skjátlast eins og öðrum.","bad_item":"Tölvuna getur nefnilega skjátlast eins og öðrum.","category":"subject_case","subcategory":null}
+{"pairID":72,"good_item":"Tölvunni getur nefnilega skjátlast eins og öðrum.","bad_item":"Tölvunnar getur nefnilega skjátlast eins og öðrum.","category":"subject_case","subcategory":null}
+{"pairID":73,"good_item":"Flugfreyjunni leist vel á að þurfa ekki að mæta aftur til vinnu alveg strax.","bad_item":"Flugfreyjan leist vel á að þurfa ekki að mæta aftur til vinnu alveg strax.","category":"subject_case","subcategory":null}
+{"pairID":74,"good_item":"Flugfreyjunni leist vel á að þurfa ekki að mæta aftur til vinnu alveg strax.","bad_item":"Flugfreyjuna leist vel á að þurfa ekki að mæta aftur til vinnu alveg strax.","category":"subject_case","subcategory":null}
+{"pairID":75,"good_item":"Flugfreyjunni leist vel á að þurfa ekki að mæta aftur til vinnu alveg strax.","bad_item":"Flugfreyjunnar leist vel á að þurfa ekki að mæta aftur til vinnu alveg strax.","category":"subject_case","subcategory":null}
+{"pairID":76,"good_item":"Forstjóranum hafði vegnað mjög vel í starfi.","bad_item":"Forstjórinn hafði vegnað mjög vel í starfi.","category":"subject_case","subcategory":null}
+{"pairID":77,"good_item":"Forstjóranum hafði vegnað mjög vel í starfi.","bad_item":"Forstjórann hafði vegnað mjög vel í starfi.","category":"subject_case","subcategory":null}
+{"pairID":78,"good_item":"Forstjóranum hafði vegnað mjög vel í starfi.","bad_item":"Forstjórans hafði vegnað mjög vel í starfi.","category":"subject_case","subcategory":null}
+{"pairID":79,"good_item":"Hverjum nákvæmlega hugkvæmdist að gera þetta svona?","bad_item":"Hver nákvæmlega hugkvæmdist að gera þetta svona?","category":"subject_case","subcategory":null}
+{"pairID":80,"good_item":"Hverjum nákvæmlega hugkvæmdist að gera þetta svona?","bad_item":"Hvern nákvæmlega hugkvæmdist að gera þetta svona?","category":"subject_case","subcategory":null}
+{"pairID":81,"good_item":"Hverjum nákvæmlega hugkvæmdist að gera þetta svona?","bad_item":"Hvers nákvæmlega hugkvæmdist að gera þetta svona?","category":"subject_case","subcategory":null}
+{"pairID":82,"good_item":"Lækninum svelgdist skyndilega á þegar hann áttaði sig á umfangi sýkingarinnar.","bad_item":"Læknirinn svelgdist skyndilega á þegar hann áttaði sig á umfangi sýkingarinnar.","category":"subject_case","subcategory":null}
+{"pairID":83,"good_item":"Lækninum svelgdist skyndilega á þegar hann áttaði sig á umfangi sýkingarinnar.","bad_item":"Lækninn svelgdist skyndilega á þegar hann áttaði sig á umfangi sýkingarinnar.","category":"subject_case","subcategory":null}
+{"pairID":84,"good_item":"Lækninum svelgdist skyndilega á þegar hann áttaði sig á umfangi sýkingarinnar.","bad_item":"Læknisins svelgdist skyndilega á þegar hann áttaði sig á umfangi sýkingarinnar.","category":"subject_case","subcategory":null}
+{"pairID":85,"good_item":"Hljómsveitinni hafði mistekist að sigra heiminn.","bad_item":"Hljómsveitin hafði mistekist að sigra heiminn.","category":"subject_case","subcategory":null}
+{"pairID":86,"good_item":"Hljómsveitinni hafði mistekist að sigra heiminn.","bad_item":"Hljómsveitina hafði mistekist að sigra heiminn.","category":"subject_case","subcategory":null}
+{"pairID":87,"good_item":"Hljómsveitinni hafði mistekist að sigra heiminn.","bad_item":"Hljómsveitarinnar hafði mistekist að sigra heiminn.","category":"subject_case","subcategory":null}
+{"pairID":88,"good_item":"Stúlkunni tókst á endanum það sem hún hafði ætlað sér.","bad_item":"Stúlkan tókst á endanum það sem hún hafði ætlað sér.","category":"subject_case","subcategory":null}
+{"pairID":89,"good_item":"Stúlkunni tókst á endanum það sem hún hafði ætlað sér.","bad_item":"Stúlkuna tókst á endanum það sem hún hafði ætlað sér.","category":"subject_case","subcategory":null}
+{"pairID":90,"good_item":"Stúlkunni tókst á endanum það sem hún hafði ætlað sér.","bad_item":"Stúlkunnar tókst á endanum það sem hún hafði ætlað sér.","category":"subject_case","subcategory":null}
+{"pairID":91,"good_item":"Eiginmanni hennar bauðst að koma með í kórferðina.","bad_item":"Eiginmaður hennar bauðst að koma með í kórferðina.","category":"subject_case","subcategory":null}
+{"pairID":92,"good_item":"Eiginmanni hennar bauðst að koma með í kórferðina.","bad_item":"Eiginmann hennar bauðst að koma með í kórferðina.","category":"subject_case","subcategory":null}
+{"pairID":93,"good_item":"Eiginmanni hennar bauðst að koma með í kórferðina.","bad_item":"Eiginmanns hennar bauðst að koma með í kórferðina.","category":"subject_case","subcategory":null}
+{"pairID":94,"good_item":"Þjóninum heyrðist viðskiptavinurinn hafa beðið um dýrustu flöskuna.","bad_item":"Þjónninn heyrðist viðskiptavinurinn hafa beðið um dýrustu flöskuna.","category":"subject_case","subcategory":null}
+{"pairID":95,"good_item":"Þjóninum heyrðist viðskiptavinurinn hafa beðið um dýrustu flöskuna.","bad_item":"Þjóninn heyrðist viðskiptavinurinn hafa beðið um dýrustu flöskuna.","category":"subject_case","subcategory":null}
+{"pairID":96,"good_item":"Þjóninum heyrðist viðskiptavinurinn hafa beðið um dýrustu flöskuna.","bad_item":"Þjónsins heyrðist viðskiptavinurinn hafa beðið um dýrustu flöskuna.","category":"subject_case","subcategory":null}
+{"pairID":97,"good_item":"Almenningi var um og ó eftir nýjustu tíðindi úr Seðlabankanum.","bad_item":"Almenningur var um og ó eftir nýjustu tíðindi úr Seðlabankanum.","category":"subject_case","subcategory":null}
+{"pairID":98,"good_item":"Almenningi var um og ó eftir nýjustu tíðindi úr Seðlabankanum.","bad_item":"Almenning var um og ó eftir nýjustu tíðindi úr Seðlabankanum.","category":"subject_case","subcategory":null}
+{"pairID":99,"good_item":"Almenningi var um og ó eftir nýjustu tíðindi úr Seðlabankanum.","bad_item":"Almennings var um og ó eftir nýjustu tíðindi úr Seðlabankanum.","category":"subject_case","subcategory":null}
+{"pairID":100,"good_item":"Hjúkkunni var allt of heitt inni í skurðstofunni.","bad_item":"Hjúkkan var allt of heitt inni í skurðstofunni.","category":"subject_case","subcategory":null}
+{"pairID":101,"good_item":"Hjúkkunni var allt of heitt inni í skurðstofunni.","bad_item":"Hjúkkuna var allt of heitt inni í skurðstofunni.","category":"subject_case","subcategory":null}
+{"pairID":102,"good_item":"Hjúkkunni var allt of heitt inni í skurðstofunni.","bad_item":"Hjúkkunnar var allt of heitt inni í skurðstofunni.","category":"subject_case","subcategory":null}
+{"pairID":103,"good_item":"Þátttekendunum stóð til boða að borða frítt á hótelinu.","bad_item":"Þátttekendurnir stóð til boða að borða frítt á hótelinu.","category":"subject_case","subcategory":null}
+{"pairID":104,"good_item":"Þátttekendunum stóð til boða að borða frítt á hótelinu.","bad_item":"Þátttekendurna stóð til boða að borða frítt á hótelinu.","category":"subject_case","subcategory":null}
+{"pairID":105,"good_item":"Þátttekendunum stóð til boða að borða frítt á hótelinu.","bad_item":"Þátttekendanna stóð til boða að borða frítt á hótelinu.","category":"subject_case","subcategory":null}
+{"pairID":106,"good_item":"Ég hef aldrei heyrt annað eins.","bad_item":"Ég hefur aldrei heyrt annað eins.","category":"verb_agreement","subcategory":null}
+{"pairID":107,"good_item":"Ég hef aldrei heyrt annað eins.","bad_item":"Ég hafið aldrei heyrt annað eins.","category":"verb_agreement","subcategory":null}
+{"pairID":108,"good_item":"Ég hef aldrei heyrt annað eins.","bad_item":"Ég hafa aldrei heyrt annað eins.","category":"verb_agreement","subcategory":null}
+{"pairID":109,"good_item":"Ég segi þér þetta bara seinna.","bad_item":"Ég segir þér þetta bara seinna.","category":"verb_agreement","subcategory":null}
+{"pairID":110,"good_item":"Ég segi þér þetta bara seinna.","bad_item":"Ég segjum þér þetta bara seinna.","category":"verb_agreement","subcategory":null}
+{"pairID":111,"good_item":"Ég segi þér þetta bara seinna.","bad_item":"Ég segja þér þetta bara seinna.","category":"verb_agreement","subcategory":null}
+{"pairID":112,"good_item":"Ég borða helst ekki rautt kjöt.","bad_item":"Ég borðar helst ekki rautt kjöt.","category":"verb_agreement","subcategory":null}
+{"pairID":113,"good_item":"Ég borða helst ekki rautt kjöt.","bad_item":"Ég borðið helst ekki rautt kjöt.","category":"verb_agreement","subcategory":null}
+{"pairID":114,"good_item":"Ég borða helst ekki rautt kjöt.","bad_item":"Ég borðum helst ekki rautt kjöt.","category":"verb_agreement","subcategory":null}
+{"pairID":115,"good_item":"Ég ætla að nýta sumarfríið í að ferðast.","bad_item":"Ég ætlar að nýta sumarfríið í að ferðast.","category":"verb_agreement","subcategory":null}
+{"pairID":116,"good_item":"Ég ætla að nýta sumarfríið í að ferðast.","bad_item":"Ég ætlið að nýta sumarfríið í að ferðast.","category":"verb_agreement","subcategory":null}
+{"pairID":117,"good_item":"Ég ætla að nýta sumarfríið í að ferðast.","bad_item":"Ég ætlum að nýta sumarfríið í að ferðast.","category":"verb_agreement","subcategory":null}
+{"pairID":118,"good_item":"Ég les mikið um helgar.","bad_item":"Ég lest mikið um helgar.","category":"verb_agreement","subcategory":null}
+{"pairID":119,"good_item":"Ég les mikið um helgar.","bad_item":"Ég lesa mikið um helgar.","category":"verb_agreement","subcategory":null}
+{"pairID":120,"good_item":"Ég les mikið um helgar.","bad_item":"Ég lesið mikið um helgar.","category":"verb_agreement","subcategory":null}
+{"pairID":121,"good_item":"Ég veit hvað ég ætla að kjósa næstu helgi.","bad_item":"Ég veist hvað ég ætla að kjósa næstu helgi.","category":"verb_agreement","subcategory":null}
+{"pairID":122,"good_item":"Ég veist hvað ég ætla að kjósa næstu helgi.","bad_item":"Ég vita hvað ég ætla að kjósa næstu helgi.","category":"verb_agreement","subcategory":null}
+{"pairID":123,"good_item":"Ég vita hvað ég ætla að kjósa næstu helgi.","bad_item":"Ég vitum hvað ég ætla að kjósa næstu helgi.","category":"verb_agreement","subcategory":null}
+{"pairID":124,"good_item":"Af hverju fórst þú ekki heim?","bad_item":"Af hverju fór þú ekki heim?","category":"verb_agreement","subcategory":null}
+{"pairID":125,"good_item":"Af hverju fórst þú ekki heim?","bad_item":"Af hverju fóruð þú ekki heim?","category":"verb_agreement","subcategory":null}
+{"pairID":126,"good_item":"Af hverju fórst þú ekki heim?","bad_item":"Af hverju fóru þú ekki heim?","category":"verb_agreement","subcategory":null}
+{"pairID":127,"good_item":"Söngst þú ekki þetta lag í gær?","bad_item":"Söng þú ekki þetta lag í gær?","category":"verb_agreement","subcategory":null}
+{"pairID":128,"good_item":"Söngst þú ekki þetta lag í gær?","bad_item":"Sunguð þú ekki þetta lag í gær?","category":"verb_agreement","subcategory":null}
+{"pairID":129,"good_item":"Söngst þú ekki þetta lag í gær?","bad_item":"Sungu þú ekki þetta lag í gær?","category":"verb_agreement","subcategory":null}
+{"pairID":130,"good_item":"Gaman að þú skulir loksins nenna að mæta á fund.","bad_item":"Gaman að þú skuli loksins nenna að mæta á fund.","category":"verb_agreement","subcategory":null}
+{"pairID":131,"good_item":"Gaman að þú skulir loksins nenna að mæta á fund.","bad_item":"Gaman að þú skuluð loksins nenna að mæta á fund.","category":"verb_agreement","subcategory":null}
+{"pairID":132,"good_item":"Gaman að þú skulir loksins nenna að mæta á fund.","bad_item":"Gaman að þú skulu loksins nenna að mæta á fund.","category":"verb_agreement","subcategory":null}
+{"pairID":133,"good_item":"Ef þú lest ekki bókina mína, verð ég mjög óánægður.","bad_item":"Ef þú les ekki bókina mína, verð ég mjög óánægður.","category":"verb_agreement","subcategory":null}
+{"pairID":134,"good_item":"Ef þú lest ekki bókina mína, verð ég mjög óánægður.","bad_item":"Ef þú lesið ekki bókina mína, verð ég mjög óánægður.","category":"verb_agreement","subcategory":null}
+{"pairID":135,"good_item":"Ef þú lest ekki bókina mína, verð ég mjög óánægður.","bad_item":"Ef þú lesa ekki bókina mína, verð ég mjög óánægður.","category":"verb_agreement","subcategory":null}
+{"pairID":136,"good_item":"Mér finnst að þú þurfir ekki að borga jafnmikið og við hin fyrir matinn.","bad_item":"Mér finnst að þú þurfi ekki að borga jafnmikið og við hin fyrir matinn.","category":"verb_agreement","subcategory":null}
+{"pairID":137,"good_item":"Mér finnst að þú þurfir ekki að borga jafnmikið og við hin fyrir matinn.","bad_item":"Mér finnst að þú þurfuð ekki að borga jafnmikið og við hin fyrir matinn.","category":"verb_agreement","subcategory":null}
+{"pairID":138,"good_item":"Mér finnst að þú þurfir ekki að borga jafnmikið og við hin fyrir matinn.","bad_item":"Mér finnst að þú þurfa ekki að borga jafnmikið og við hin fyrir matinn.","category":"verb_agreement","subcategory":null}
+{"pairID":139,"good_item":"Gerir þú við tölvur og þess háttar?","bad_item":"Gerið þú við tölvur og þess háttar?","category":"verb_agreement","subcategory":null}
+{"pairID":140,"good_item":"Gerir þú við tölvur og þess háttar?","bad_item":"Geri þú við tölvur og þess háttar?","category":"verb_agreement","subcategory":null}
+{"pairID":141,"good_item":"Gerir þú við tölvur og þess háttar?","bad_item":"Gera þú við tölvur og þess háttar?","category":"verb_agreement","subcategory":null}
+{"pairID":142,"good_item":"Fjölskyldan er í fríi um þessar mundir.","bad_item":"Fjölskyldan ert í fríi um þessar mundir.","category":"verb_agreement","subcategory":null}
+{"pairID":143,"good_item":"Fjölskyldan er í fríi um þessar mundir.","bad_item":"Fjölskyldan erum í fríi um þessar mundir.","category":"verb_agreement","subcategory":null}
+{"pairID":144,"good_item":"Fjölskyldan er í fríi um þessar mundir.","bad_item":"Fjölskyldan eruð í fríi um þessar mundir.","category":"verb_agreement","subcategory":null}
+{"pairID":145,"good_item":"Hann vinnur hálft árið úti á landi.","bad_item":"Hann vinn hálft árið úti á landi.","category":"verb_agreement","subcategory":null}
+{"pairID":146,"good_item":"Hann vinnur hálft árið úti á landi.","bad_item":"Hann vinna hálft árið úti á landi.","category":"verb_agreement","subcategory":null}
+{"pairID":147,"good_item":"Hann vinnur hálft árið úti á landi.","bad_item":"Hann vinnum hálft árið úti á landi.","category":"verb_agreement","subcategory":null}
+{"pairID":148,"good_item":"Hún getur hæglega gert þetta.","bad_item":"Hún get hæglega gert þetta.","category":"verb_agreement","subcategory":null}
+{"pairID":149,"good_item":"Hún getur hæglega gert þetta.","bad_item":"Hún geta hæglega gert þetta.","category":"verb_agreement","subcategory":null}
+{"pairID":150,"good_item":"Hún getur hæglega gert þetta.","bad_item":"Hún getið hæglega gert þetta.","category":"verb_agreement","subcategory":null}
+{"pairID":151,"good_item":"Samstarfsmaður minn heyrir illa.","bad_item":"Samstarfsmaður minn heyri illa.","category":"verb_agreement","subcategory":null}
+{"pairID":152,"good_item":"Samstarfsmaður minn heyrir illa.","bad_item":"Samstarfsmaður minn heyra illa.","category":"verb_agreement","subcategory":null}
+{"pairID":153,"good_item":"Samstarfsmaður minn heyrir illa.","bad_item":"Samstarfsmaður minn heyrið illa.","category":"verb_agreement","subcategory":null}
+{"pairID":154,"good_item":"Vatnið rennur til sjávar í firðinum.","bad_item":"Vatnið renna til sjávar í firðinum.","category":"verb_agreement","subcategory":null}
+{"pairID":155,"good_item":"Vatnið rennur til sjávar í firðinum.","bad_item":"Vatnið renn til sjávar í firðinum.","category":"verb_agreement","subcategory":null}
+{"pairID":156,"good_item":"Vatnið rennur til sjávar í firðinum.","bad_item":"Vatnið rennum til sjávar í firðinum.","category":"verb_agreement","subcategory":null}
+{"pairID":157,"good_item":"Barnið man ekki lengur hvað það gerði við leikfangið sitt.","bad_item":"Barnið manst ekki lengur hvað það gerði við leikfangið sitt.","category":"verb_agreement","subcategory":null}
+{"pairID":158,"good_item":"Barnið man ekki lengur hvað það gerði við leikfangið sitt.","bad_item":"Barnið muna ekki lengur hvað það gerði við leikfangið sitt.","category":"verb_agreement","subcategory":null}
+{"pairID":159,"good_item":"Barnið man ekki lengur hvað það gerði við leikfangið sitt.","bad_item":"Barnið munið ekki lengur hvað það gerði við leikfangið sitt.","category":"verb_agreement","subcategory":null}
+{"pairID":160,"good_item":"Við berum út póst um helgar.","bad_item":"Við berið út póst um helgar.","category":"verb_agreement","subcategory":null}
+{"pairID":161,"good_item":"Við berum út póst um helgar.","bad_item":"Við berð út póst um helgar.","category":"verb_agreement","subcategory":null}
+{"pairID":162,"good_item":"Við berum út póst um helgar.","bad_item":"Við bera út póst um helgar.","category":"verb_agreement","subcategory":null}
+{"pairID":163,"good_item":"Við sjáum yfirleitt um eftirréttinn.","bad_item":"Við sjá yfirleitt um eftirréttinn.","category":"verb_agreement","subcategory":null}
+{"pairID":164,"good_item":"Við sjáum yfirleitt um eftirréttinn.","bad_item":"Við sjáið yfirleitt um eftirréttinn.","category":"verb_agreement","subcategory":null}
+{"pairID":165,"good_item":"Við sjáum yfirleitt um eftirréttinn.","bad_item":"Við sérð yfirleitt um eftirréttinn.","category":"verb_agreement","subcategory":null}
+{"pairID":166,"good_item":"Við stritum allan daginn baki brotnu.","bad_item":"Við strita allan daginn baki brotnu.","category":"verb_agreement","subcategory":null}
+{"pairID":167,"good_item":"Við stritum allan daginn baki brotnu.","bad_item":"Við stritið allan daginn baki brotnu.","category":"verb_agreement","subcategory":null}
+{"pairID":168,"good_item":"Við stritum allan daginn baki brotnu.","bad_item":"Við stritar allan daginn baki brotnu.","category":"verb_agreement","subcategory":null}
+{"pairID":169,"good_item":"Við gefum þeim gjöfina saman.","bad_item":"Við gefa þeim gjöfina saman.","category":"verb_agreement","subcategory":null}
+{"pairID":170,"good_item":"Við gefum þeim gjöfina saman.","bad_item":"Við gefið þeim gjöfina saman.","category":"verb_agreement","subcategory":null}
+{"pairID":171,"good_item":"Við gefum þeim gjöfina saman.","bad_item":"Við gef þeim gjöfina saman.","category":"verb_agreement","subcategory":null}
+{"pairID":172,"good_item":"Við eigum að vera mætt heim klukkan tólf.","bad_item":"Við eiga að vera mætt heim klukkan tólf.","category":"verb_agreement","subcategory":null}
+{"pairID":173,"good_item":"Við eigum að vera mætt heim klukkan tólf.","bad_item":"Við eigið að vera mætt heim klukkan tólf.","category":"verb_agreement","subcategory":null}
+{"pairID":174,"good_item":"Við eigum að vera mætt heim klukkan tólf.","bad_item":"Við eigi að vera mætt heim klukkan tólf.","category":"verb_agreement","subcategory":null}
+{"pairID":175,"good_item":"Við skiljum ekkert í því sem er að gerast.","bad_item":"Við skilja ekkert í því sem er að gerast.","category":"verb_agreement","subcategory":null}
+{"pairID":176,"good_item":"Við skiljum ekkert í því sem er að gerast.","bad_item":"Við skilið ekkert í því sem er að gerast.","category":"verb_agreement","subcategory":null}
+{"pairID":177,"good_item":"Við skiljum ekkert í því sem er að gerast.","bad_item":"Við skilur ekkert í því sem er að gerast.","category":"verb_agreement","subcategory":null}
+{"pairID":178,"good_item":"Borðið þið nú matinn ykkar.","bad_item":"Borða þið nú matinn ykkar.","category":"verb_agreement","subcategory":null}
+{"pairID":179,"good_item":"Borðið þið nú matinn ykkar.","bad_item":"Borðar þið nú matinn ykkar.","category":"verb_agreement","subcategory":null}
+{"pairID":180,"good_item":"Borðið þið nú matinn ykkar.","bad_item":"Borðum þið nú matinn ykkar.","category":"verb_agreement","subcategory":null}
+{"pairID":181,"good_item":"Ætlið þið öll í útileguna?","bad_item":"Ætla þið öll í útileguna?","category":"verb_agreement","subcategory":null}
+{"pairID":182,"good_item":"Ætlið þið öll í útileguna?","bad_item":"Ætlum þið öll í útileguna?","category":"verb_agreement","subcategory":null}
+{"pairID":183,"good_item":"Ætlið þið öll í útileguna?","bad_item":"Ætlar þið öll í útileguna?","category":"verb_agreement","subcategory":null}
+{"pairID":184,"good_item":"Þið skiljið vonandi það sem ég er að segja.","bad_item":"Þið skilja vonandi það sem ég er að segja.","category":"verb_agreement","subcategory":null}
+{"pairID":185,"good_item":"Þið skiljið vonandi það sem ég er að segja.","bad_item":"Þið skil vonandi það sem ég er að segja.","category":"verb_agreement","subcategory":null}
+{"pairID":186,"good_item":"Þið skiljið vonandi það sem ég er að segja.","bad_item":"Þið skilur vonandi það sem ég er að segja.","category":"verb_agreement","subcategory":null}
+{"pairID":187,"good_item":"Þið megið ekki fara með þetta lengra.","bad_item":"Þið mega ekki fara með þetta lengra.","category":"verb_agreement","subcategory":null}
+{"pairID":188,"good_item":"Þið megið ekki fara með þetta lengra.","bad_item":"Þið megum ekki fara með þetta lengra.","category":"verb_agreement","subcategory":null}
+{"pairID":189,"good_item":"Þið megið ekki fara með þetta lengra.","bad_item":"Þið megi ekki fara með þetta lengra.","category":"verb_agreement","subcategory":null}
+{"pairID":190,"good_item":"Þið ryksugið stigaganginn ekki nógu oft.","bad_item":"Þið ryksuga stigaganginn ekki nógu oft.","category":"verb_agreement","subcategory":null}
+{"pairID":191,"good_item":"Þið ryksugið stigaganginn ekki nógu oft.","bad_item":"Þið ryksugum stigaganginn ekki nógu oft.","category":"verb_agreement","subcategory":null}
+{"pairID":192,"good_item":"Þið ryksugið stigaganginn ekki nógu oft.","bad_item":"Þið ryksugar stigaganginn ekki nógu oft.","category":"verb_agreement","subcategory":null}
+{"pairID":193,"good_item":"Þið skuluð ekki fara í vinnuna alveg strax.","bad_item":"Þið skulum ekki fara í vinnuna alveg strax.","category":"verb_agreement","subcategory":null}
+{"pairID":194,"good_item":"Þið skuluð ekki fara í vinnuna alveg strax.","bad_item":"Þið skulu ekki fara í vinnuna alveg strax.","category":"verb_agreement","subcategory":null}
+{"pairID":195,"good_item":"Þið skuluð ekki fara í vinnuna alveg strax.","bad_item":"Þið skulir ekki fara í vinnuna alveg strax.","category":"verb_agreement","subcategory":null}
+{"pairID":196,"good_item":"Klukkan var orðin margt þegar þau komu heim.","bad_item":"Klukkan var orðin margt þegar þau komum heim.","category":"verb_agreement","subcategory":null}
+{"pairID":197,"good_item":"Klukkan var orðin margt þegar þau komu heim.","bad_item":"Klukkan var orðin margt þegar þau komið heim.","category":"verb_agreement","subcategory":null}
+{"pairID":198,"good_item":"Klukkan var orðin margt þegar þau komu heim.","bad_item":"Klukkan var orðin margt þegar þau komi heim.","category":"verb_agreement","subcategory":null}
+{"pairID":199,"good_item":"Krakkarnir leika sér fallega úti í garði.","bad_item":"Krakkarnir leikum sér fallega úti í garði.","category":"verb_agreement","subcategory":null}
+{"pairID":200,"good_item":"Krakkarnir leika sér fallega úti í garði.","bad_item":"Krakkarnir leikur sér fallega úti í garði.","category":"verb_agreement","subcategory":null}
+{"pairID":201,"good_item":"Krakkarnir leika sér fallega úti í garði.","bad_item":"Krakkarnir leikið sér fallega úti í garði.","category":"verb_agreement","subcategory":null}
+{"pairID":202,"good_item":"Blómin ilma gríðarlega vel á sumrin.","bad_item":"Blómin ilmar gríðarlega vel á sumrin.","category":"verb_agreement","subcategory":null}
+{"pairID":203,"good_item":"Blómin ilma gríðarlega vel á sumrin.","bad_item":"Blómin ilmum gríðarlega vel á sumrin.","category":"verb_agreement","subcategory":null}
+{"pairID":204,"good_item":"Blómin ilma gríðarlega vel á sumrin.","bad_item":"Blómin ilmið gríðarlega vel á sumrin.","category":"verb_agreement","subcategory":null}
+{"pairID":205,"good_item":"Allir skrifa eitthvað fallegt á kortið.","bad_item":"Allir skrifar eitthvað fallegt á kortið.","category":"verb_agreement","subcategory":null}
+{"pairID":206,"good_item":"Allir skrifa eitthvað fallegt á kortið.","bad_item":"Allir skrifið eitthvað fallegt á kortið.","category":"verb_agreement","subcategory":null}
+{"pairID":207,"good_item":"Allir skrifa eitthvað fallegt á kortið.","bad_item":"Allir skrifum eitthvað fallegt á kortið.","category":"verb_agreement","subcategory":null}
+{"pairID":208,"good_item":"Þau tala öll mjög góða íslensku.","bad_item":"Þau talar öll mjög góða íslensku.","category":"verb_agreement","subcategory":null}
+{"pairID":209,"good_item":"Þau tala öll mjög góða íslensku.","bad_item":"Þau talið öll mjög góða íslensku.","category":"verb_agreement","subcategory":null}
+{"pairID":210,"good_item":"Þau tala öll mjög góða íslensku.","bad_item":"Þau tölum öll mjög góða íslensku.","category":"verb_agreement","subcategory":null}
+{"pairID":211,"good_item":"Foreldrarnir reyna sitt besta við að koma börnunum í háttinn.","bad_item":"Foreldrarnir reyni sitt besta við að koma börnunum í háttinn.","category":"verb_agreement","subcategory":null}
+{"pairID":212,"good_item":"Foreldrarnir reyna sitt besta við að koma börnunum í háttinn.","bad_item":"Foreldrarnir reynir sitt besta við að koma börnunum í háttinn.","category":"verb_agreement","subcategory":null}
+{"pairID":213,"good_item":"Foreldrarnir reyna sitt besta við að koma börnunum í háttinn.","bad_item":"Foreldrarnir reynið sitt besta við að koma börnunum í háttinn.","category":"verb_agreement","subcategory":null}
+{"pairID":214,"good_item":"Ísskápurinn var troðfullur af mat.","bad_item":"Ísskápurinn var troðfull af mat.","category":"predicate_agreement","subcategory":"masc_singular"}
+{"pairID":215,"good_item":"Ísskápurinn var troðfullur af mat.","bad_item":"Ísskápurinn var troðfullt af mat.","category":"predicate_agreement","subcategory":"masc_singular"}
+{"pairID":216,"good_item":"Kaffibollinn sem ég nota alltaf í vinnunni er brúnn.","bad_item":"Kaffibollinn sem ég nota alltaf í vinnunni er brún.","category":"predicate_agreement","subcategory":"masc_singular"}
+{"pairID":217,"good_item":"Kaffibollinn sem ég nota alltaf í vinnunni er brúnn.","bad_item":"Kaffibollinn sem ég nota alltaf í vinnunni er brúnt.","category":"predicate_agreement","subcategory":"masc_singular"}
+{"pairID":218,"good_item":"Veitingastaðurinn þykir vel heppnaður.","bad_item":"Veitingastaðurinn þykir vel heppnuð.","category":"predicate_agreement","subcategory":"masc_singular"}
+{"pairID":219,"good_item":"Veitingastaðurinn þykir vel heppnaður.","bad_item":"Veitingastaðurinn þykir vel heppnað.","category":"predicate_agreement","subcategory":"masc_singular"}
+{"pairID":220,"good_item":"Prentarinn á skrifstofunni er næstum alltaf bilaður.","bad_item":"Prentarinn á skrifstofunni er næstum alltaf biluð.","category":"predicate_agreement","subcategory":"masc_singular"}
+{"pairID":221,"good_item":"Prentarinn á skrifstofunni er næstum alltaf bilaður.","bad_item":"Prentarinn á skrifstofunni er næstum alltaf bilað.","category":"predicate_agreement","subcategory":"masc_singular"}
+{"pairID":222,"good_item":"Frændi minn sem býr í Ástralíu er lasinn.","bad_item":"Frændi minn sem býr í Ástralíu er lasin.","category":"predicate_agreement","subcategory":"masc_singular"}
+{"pairID":223,"good_item":"Frændi minn sem býr í Ástralíu er lasinn.","bad_item":"Frændi minn sem býr í Ástralíu er lasið.","category":"predicate_agreement","subcategory":"masc_singular"}
+{"pairID":224,"good_item":"Úrslitaleikurinn á mótinu var á endanum hundleiðinlegur.","bad_item":"Úrslitaleikurinn á mótinu var á endanum hundleiðinleg.","category":"predicate_agreement","subcategory":"masc_singular"}
+{"pairID":225,"good_item":"Úrslitaleikurinn á mótinu var á endanum hundleiðinlegur.","bad_item":"Úrslitaleikurinn á mótinu var á endanum hundleiðinlegt.","category":"predicate_agreement","subcategory":"masc_singular"}
+{"pairID":226,"good_item":"Aðalleikarinn í þáttunum finnst mér alltaf mjög fyndinn.","bad_item":"Aðalleikarinn í þáttunum finnst mér alltaf mjög fyndin.","category":"predicate_agreement","subcategory":"masc_singular"}
+{"pairID":227,"good_item":"Aðalleikarinn í þáttunum finnst mér alltaf mjög fyndinn.","bad_item":"Aðalleikarinn í þáttunum finnst mér alltaf mjög fyndið.","category":"predicate_agreement","subcategory":"masc_singular"}
+{"pairID":228,"good_item":"Skattarnir hafa verið mjög háir að undanförnu.","bad_item":"Skattarnir hafa verið mjög háar að undanförnu.","category":"predicate_agreement","subcategory":"masc_plural"}
+{"pairID":229,"good_item":"Skattarnir hafa verið mjög háir að undanförnu.","bad_item":"Skattarnir hafa verið mjög há að undanförnu.","category":"predicate_agreement","subcategory":"masc_plural"}
+{"pairID":230,"good_item":"Nýju strigaskórnir sem mamma var að kaupa sér eru strax týndir.","bad_item":"Nýju strigaskórnir sem mamma var að kaupa sér eru strax týndar.","category":"predicate_agreement","subcategory":"masc_plural"}
+{"pairID":231,"good_item":"Nýju strigaskórnir sem mamma var að kaupa sér eru strax týndir.","bad_item":"Nýju strigaskórnir sem mamma var að kaupa sér eru strax týnd.","category":"predicate_agreement","subcategory":"masc_plural"}
+{"pairID":232,"good_item":"Hádegishittingarnir á gamla vinnustaðnum voru mjög skemmtilegir.","bad_item":"Hádegishittingarnir á gamla vinnustaðnum voru mjög skemmtilegar.","category":"predicate_agreement","subcategory":"masc_plural"}
+{"pairID":233,"good_item":"Hádegishittingarnir á gamla vinnustaðnum voru mjög skemmtilegir.","bad_item":"Hádegishittingarnir á gamla vinnustaðnum voru mjög skemmtileg.","category":"predicate_agreement","subcategory":"masc_plural"}
+{"pairID":234,"good_item":"Stólarnir sem við pöntuðum í íbúðina okkar eiga að vera svartir.","bad_item":"Stólarnir sem við pöntuðum í íbúðina okkar eiga að vera svartar.","category":"predicate_agreement","subcategory":"masc_plural"}
+{"pairID":235,"good_item":"Stólarnir sem við pöntuðum í íbúðina okkar eiga að vera svartir.","bad_item":"Stólarnir sem við pöntuðum í íbúðina okkar eiga að vera svört.","category":"predicate_agreement","subcategory":"masc_plural"}
+{"pairID":236,"good_item":"Grunnskólarnir í gamla hverfinu mínu eru mjög góðir.","bad_item":"Grunnskólarnir í gamla hverfinu mínu eru mjög góðar.","category":"predicate_agreement","subcategory":"masc_plural"}
+{"pairID":237,"good_item":"Grunnskólarnir í gamla hverfinu mínu eru mjög góðir.","bad_item":"Grunnskólarnir í gamla hverfinu mínu eru mjög góð.","category":"predicate_agreement","subcategory":"masc_plural"}
+{"pairID":238,"good_item":"Tónleikarnir um helgina voru alveg stórkostlegir.","bad_item":"Tónleikarnir um helgina voru alveg stórkostlegar.","category":"predicate_agreement","subcategory":"masc_plural"}
+{"pairID":239,"good_item":"Tónleikarnir um helgina voru alveg stórkostlegir.","bad_item":"Tónleikarnir um helgina voru alveg stórkostleg.","category":"predicate_agreement","subcategory":"masc_plural"}
+{"pairID":240,"good_item":"Drykkirnir þurfa ekki endilega að vera áfengir.","bad_item":"Drykkirnir þurfa ekki endilega að vera áfengar.","category":"predicate_agreement","subcategory":"masc_plural"}
+{"pairID":241,"good_item":"Drykkirnir þurfa ekki endilega að vera áfengir.","bad_item":"Drykkirnir þurfa ekki endilega að vera áfeng.","category":"predicate_agreement","subcategory":"masc_plural"}
+{"pairID":242,"good_item":"Taflan sem átti að hengja upp í stofunni var brotin.","bad_item":"Taflan sem átti að hengja upp í stofunni var brotinn.","category":"predicate_agreement","subcategory":"fem_singular"}
+{"pairID":243,"good_item":"Taflan sem átti að hengja upp í stofunni var brotin.","bad_item":"Taflan sem átti að hengja upp í stofunni var brotið.","category":"predicate_agreement","subcategory":"fem_singular"}
+{"pairID":244,"good_item":"Þvottavélin sem ég setti af stað þegar ég vaknaði ætti að vera búin.","bad_item":"Þvottavélin sem ég setti af stað þegar ég vaknaði ætti að vera búinn.","category":"predicate_agreement","subcategory":"fem_singular"}
+{"pairID":245,"good_item":"Þvottavélin sem ég setti af stað þegar ég vaknaði ætti að vera búin.","bad_item":"Þvottavélin sem ég setti af stað þegar ég vaknaði ætti að vera búið.","category":"predicate_agreement","subcategory":"fem_singular"}
+{"pairID":246,"good_item":"Mjólkin sem hefur staðið inni í ísskáp frá því á mánudaginn er sennilega skemmd.","bad_item":"Mjólkin sem hefur staðið inni í ísskáp frá því á mánudaginn er sennilega skemmdur.","category":"predicate_agreement","subcategory":"fem_singular"}
+{"pairID":247,"good_item":"Mjólkin sem hefur staðið inni í ísskáp frá því á mánudaginn er sennilega skemmd.","bad_item":"Mjólkin sem hefur staðið inni í ísskáp frá því á mánudaginn er sennilega skemmt.","category":"predicate_agreement","subcategory":"fem_singular"}
+{"pairID":248,"good_item":"Bókin sem mig langaði mest í í afmælisgjöf er uppseld allsstaðar.","bad_item":"Bókin sem mig langaði mest í í afmælisgjöf er uppseldur allsstaðar.","category":"predicate_agreement","subcategory":"fem_singular"}
+{"pairID":249,"good_item":"Bókin sem mig langaði mest í í afmælisgjöf er uppseld allsstaðar.","bad_item":"Bókin sem mig langaði mest í í afmælisgjöf er uppselt allsstaðar.","category":"predicate_agreement","subcategory":"fem_singular"}
+{"pairID":250,"good_item":"Hleðslusnúran fyrir símann minn er slitin.","bad_item":"Hleðslusnúran fyrir símann minn er slitinn.","category":"predicate_agreement","subcategory":"fem_singular"}
+{"pairID":251,"good_item":"Hleðslusnúran fyrir símann minn er slitin.","bad_item":"Hleðslusnúran fyrir símann minn er slitið.","category":"predicate_agreement","subcategory":"fem_singular"}
+{"pairID":252,"good_item":"Súkkulaðikakan í afmælisveislunni var gómsæt.","bad_item":"Súkkulaðikakan í afmælisveislunni var gómsætur.","category":"predicate_agreement","subcategory":"fem_singular"}
+{"pairID":253,"good_item":"Súkkulaðikakan í afmælisveislunni var gómsæt.","bad_item":"Súkkulaðikakan í afmælisveislunni var gómsætt.","category":"predicate_agreement","subcategory":"fem_singular"}
+{"pairID":254,"good_item":"Nýja stelpan á leikskólanum var mjög feimin.","bad_item":"Nýja stelpan á leikskólanum var mjög feiminn.","category":"predicate_agreement","subcategory":"fem_singular"}
+{"pairID":255,"good_item":"Nýja stelpan á leikskólanum var mjög feimin.","bad_item":"Nýja stelpan á leikskólanum var mjög feimið.","category":"predicate_agreement","subcategory":"fem_singular"}
+{"pairID":256,"good_item":"Þessar kvikmyndir eru mjög skemmtilegar.","bad_item":"Þessar kvikmyndir eru mjög skemmtilegir.","category":"predicate_agreement","subcategory":"fem_plural"}
+{"pairID":257,"good_item":"Þessar kvikmyndir eru mjög skemmtilegar.","bad_item":"Þessar kvikmyndir eru mjög skemmtileg.","category":"predicate_agreement","subcategory":"fem_plural"}
+{"pairID":258,"good_item":"Flugvélarnar sem áttu að fara frá Íslandi í morgun eru allar á eftir áætlun.","bad_item":"Flugvélarnar sem áttu að fara frá Íslandi í morgun eru allir á eftir áætlun.","category":"predicate_agreement","subcategory":"fem_plural"}
+{"pairID":259,"good_item":"Flugvélarnar sem áttu að fara frá Íslandi í morgun eru allar á eftir áætlun.","bad_item":"Flugvélarnar sem áttu að fara frá Íslandi í morgun eru öll á eftir áætlun.","category":"predicate_agreement","subcategory":"fem_plural"}
+{"pairID":260,"good_item":"Bólurnar sem sonur minn fékk á bakið og andlitið eru loksins farnar.","bad_item":"Bólurnar sem sonur minn fékk á bakið og andlitið eru loksins farnir.","category":"predicate_agreement","subcategory":"fem_plural"}
+{"pairID":261,"good_item":"Bólurnar sem sonur minn fékk á bakið og andlitið eru loksins farnar.","bad_item":"Bólurnar sem sonur minn fékk á bakið og andlitið eru loksins farin.","category":"predicate_agreement","subcategory":"fem_plural"}
+{"pairID":262,"good_item":"Greinarnar sem við áttum að lesa fyrir umræðutímann voru því miður hundleiðinlegar.","bad_item":"Greinarnar sem við áttum að lesa fyrir umræðutímann voru því miður hundleiðinlegir.","category":"predicate_agreement","subcategory":"fem_plural"}
+{"pairID":263,"good_item":"Greinarnar sem við áttum að lesa fyrir umræðutímann voru því miður hundleiðinlegar.","bad_item":"Greinarnar sem við áttum að lesa fyrir umræðutímann voru því miður hundleiðinleg.","category":"predicate_agreement","subcategory":"fem_plural"}
+{"pairID":264,"good_item":"Núðlurnar voru alltof lengi á leiðinni heim til okkar og voru svo á endanum kaldar.","bad_item":"Núðlurnar voru alltof lengi á leiðinni heim til okkar og voru svo á endanum kaldir.","category":"predicate_agreement","subcategory":"fem_plural"}
+{"pairID":265,"good_item":"Núðlurnar voru alltof lengi á leiðinni heim til okkar og voru svo á endanum kaldar.","bad_item":"Núðlurnar voru alltof lengi á leiðinni heim til okkar og voru svo á endanum köld.","category":"predicate_agreement","subcategory":"fem_plural"}
+{"pairID":266,"good_item":"Formúlurnar sem við þurftum að læra fyrir prófið voru hrikalega flóknar.","bad_item":"Formúlurnar sem við þurftum að læra fyrir prófið voru hrikalega flóknir.","category":"predicate_agreement","subcategory":"fem_plural"}
+{"pairID":267,"good_item":"Formúlurnar sem við þurftum að læra fyrir prófið voru hrikalega flóknar.","bad_item":"Formúlurnar sem við þurftum að læra fyrir prófið voru hrikalega flókin.","category":"predicate_agreement","subcategory":"fem_plural"}
+{"pairID":268,"good_item":"Hjólreiðaferðirnar sem við fórum í sumar voru metnaðarfullar.","bad_item":"Hjólreiðaferðirnar sem við fórum í sumar voru metnaðarfullir.","category":"predicate_agreement","subcategory":"fem_plural"}
+{"pairID":269,"good_item":"Hjólreiðaferðirnar sem við fórum í sumar voru metnaðarfullar.","bad_item":"Hjólreiðaferðirnar sem við fórum í sumar voru metnaðarfull.","category":"predicate_agreement","subcategory":"fem_plural"}
+{"pairID":270,"good_item":"Þetta bananabrauð er rosalega gott.","bad_item":"Þetta bananabrauð er rosalega góður.","category":"predicate_agreement","subcategory":"neuter_singular"}
+{"pairID":271,"good_item":"Þetta bananabrauð er rosalega gott.","bad_item":"Þetta bananabrauð er rosalega góð.","category":"predicate_agreement","subcategory":"neuter_singular"}
+{"pairID":272,"good_item":"Andrúmsloftið á biðstofunni var spennuþrungið.","bad_item":"Andrúmsloftið á biðstofunni var spennuþrunginn.","category":"predicate_agreement","subcategory":"neuter_singular"}
+{"pairID":273,"good_item":"Andrúmsloftið á biðstofunni var spennuþrungið.","bad_item":"Andrúmsloftið á biðstofunni var spennuþrungin.","category":"predicate_agreement","subcategory":"neuter_singular"}
+{"pairID":274,"good_item":"Umræðuefnið á kaffistofunni var oftar en ekki sprenghlægilegt.","bad_item":"Umræðuefnið á kaffistofunni var oftar en ekki sprenghlægilegur.","category":"predicate_agreement","subcategory":"neuter_singular"}
+{"pairID":275,"good_item":"Umræðuefnið á kaffistofunni var oftar en ekki sprenghlægilegt.","bad_item":"Umræðuefnið á kaffistofunni var oftar en ekki sprenghlægileg.","category":"predicate_agreement","subcategory":"neuter_singular"}
+{"pairID":276,"good_item":"Nýja barnið þeirra Jóns og Helgu er ekkert smá krúttlegt.","bad_item":"Nýja barnið þeirra Jóns og Helgu er ekkert smá krúttlegur.","category":"predicate_agreement","subcategory":"neuter_singular"}
+{"pairID":277,"good_item":"Nýja barnið þeirra Jóns og Helgu er ekkert smá krúttlegt.","bad_item":"Nýja barnið þeirra Jóns og Helgu er ekkert smá krúttleg.","category":"predicate_agreement","subcategory":"neuter_singular"}
+{"pairID":278,"good_item":"Hlaupið sem við vinahópurinn skráðum okkur í þykir mjög erfitt.","bad_item":"Hlaupið sem við vinahópurinn skráðum okkur í þykir mjög erfiður.","category":"predicate_agreement","subcategory":"neuter_singular"}
+{"pairID":279,"good_item":"Hlaupið sem við vinahópurinn skráðum okkur í þykir mjög erfitt.","bad_item":"Hlaupið sem við vinahópurinn skráðum okkur í þykir mjög erfið.","category":"predicate_agreement","subcategory":"neuter_singular"}
+{"pairID":280,"good_item":"Vínið sem þau komu með er víst mjög gamalt.","bad_item":"Vínið sem þau komu með er víst mjög gamall.","category":"predicate_agreement","subcategory":"neuter_singular"}
+{"pairID":281,"good_item":"Vínið sem þau komu með er víst mjög gamalt.","bad_item":"Vínið sem þau komu með er víst mjög gömul.","category":"predicate_agreement","subcategory":"neuter_singular"}
+{"pairID":282,"good_item":"Markið sem réði úrslitum í leiknum var sérlega glæsilegt.","bad_item":"Markið sem réði úrslitum í leiknum var sérlega glæsilegur.","category":"predicate_agreement","subcategory":"neuter_singular"}
+{"pairID":283,"good_item":"Markið sem réði úrslitum í leiknum var sérlega glæsilegt.","bad_item":"Markið sem réði úrslitum í leiknum var sérlega glæsileg.","category":"predicate_agreement","subcategory":"neuter_singular"}
+{"pairID":284,"good_item":"Mælitækin sem notuð voru í tilrauninni voru ónýt.","bad_item":"Mælitækin sem notuð voru í tilrauninni voru ónýtir.","category":"predicate_agreement","subcategory":"neuter_plural"}
+{"pairID":285,"good_item":"Mælitækin sem notuð voru í tilrauninni voru ónýt.","bad_item":"Mælitækin sem notuð voru í tilrauninni voru ónýtar.","category":"predicate_agreement","subcategory":"neuter_plural"}
+{"pairID":286,"good_item":"Heyrnartólin sem ég keypti mér á flugvellinum eru stálgrá.","bad_item":"Heyrnartólin sem ég keypti mér á flugvellinum eru stálgráir.","category":"predicate_agreement","subcategory":"neuter_plural"}
+{"pairID":287,"good_item":"Heyrnartólin sem ég keypti mér á flugvellinum eru stálgrá.","bad_item":"Heyrnartólin sem ég keypti mér á flugvellinum eru stálgráar.","category":"predicate_agreement","subcategory":"neuter_plural"}
+{"pairID":288,"good_item":"Húsgögnin sem amma þín gaf okkur eru alveg yndisleg.","bad_item":"Húsgögnin sem amma þín gaf okkur eru alveg yndislegir.","category":"predicate_agreement","subcategory":"neuter_plural"}
+{"pairID":289,"good_item":"Húsgögnin sem amma þín gaf okkur eru alveg yndisleg.","bad_item":"Húsgögnin sem amma þín gaf okkur eru alveg yndislegar.","category":"predicate_agreement","subcategory":"neuter_plural"}
+{"pairID":290,"good_item":"Evrópusambandsríkin eru gríðarlega fjölbreytt innbyrðis.","bad_item":"Evrópusambandsríkin eru gríðarlega fjölbreyttir innbyrðis.","category":"predicate_agreement","subcategory":"neuter_plural"}
+{"pairID":291,"good_item":"Evrópusambandsríkin eru gríðarlega fjölbreytt innbyrðis.","bad_item":"Evrópusambandsríkin eru gríðarlega fjölbreyttar innbyrðis.","category":"predicate_agreement","subcategory":"neuter_plural"}
+{"pairID":292,"good_item":"Verðlaunin fyrir fyrsta sæti í keppninni þykja gríðarlega vegleg.","bad_item":"Verðlaunin fyrir fyrsta sæti í keppninni þykja gríðarlega veglegir.","category":"predicate_agreement","subcategory":"neuter_plural"}
+{"pairID":293,"good_item":"Verðlaunin fyrir fyrsta sæti í keppninni þykja gríðarlega vegleg.","bad_item":"Verðlaunin fyrir fyrsta sæti í keppninni þykja gríðarlega veglegar.","category":"predicate_agreement","subcategory":"neuter_plural"}
+{"pairID":294,"good_item":"Blómin á þessari plöntu kunna að vera eitruð.","bad_item":"Blómin á þessari plöntu kunna að vera eitraðir.","category":"predicate_agreement","subcategory":"neuter_plural"}
+{"pairID":295,"good_item":"Blómin á þessari plöntu kunna að vera eitruð.","bad_item":"Blómin á þessari plöntu kunna að vera eitraðar.","category":"predicate_agreement","subcategory":"neuter_plural"}
+{"pairID":296,"good_item":"Síðustu áramót voru óvenju róleg.","bad_item":"Síðustu áramót voru óvenju rólegir.","category":"predicate_agreement","subcategory":"neuter_plural"}
+{"pairID":297,"good_item":"Síðustu áramót voru óvenju róleg.","bad_item":"Síðustu áramót voru óvenju rólegar.","category":"predicate_agreement","subcategory":"neuter_plural"}
+{"pairID":298,"good_item":"Guðrún er góður bílstjóri.","bad_item":"Guðrún er góð bílstjóri.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":299,"good_item":"Anna er hræðilegur kokkur.","bad_item":"Anna er hræðileg kokkur.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":300,"good_item":"Sigríður er gamall prófessor.","bad_item":"Sigríður er gömul prófessor.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":301,"good_item":"Kristín er íslenskur rithöfundur.","bad_item":"Kristín er íslensk rithöfundur.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":302,"good_item":"Margrét er latur nemandi.","bad_item":"Margrét er löt nemandi.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":303,"good_item":"Helga er ungur forseti.","bad_item":"Helga er ung forseti.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":304,"good_item":"Sigrún er nýr forritari.","bad_item":"Sigrún er ný forritari.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":305,"good_item":"Ingibjörg er vinsæll prestur.","bad_item":"Ingibjörg er vinsæl prestur.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":306,"good_item":"María er þekktur geimfari.","bad_item":"María er þekkt geimfari.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":307,"good_item":"Jóhanna er fyndinn grínisti.","bad_item":"Jóhanna er fyndin grínisti.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":308,"good_item":"Elín er umdeildur kennari.","bad_item":"Elín er umdeild kennari.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":309,"good_item":"Katrín er misskilinn snillingur.","bad_item":"Katrín er misskilin snillingur.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":310,"good_item":"Guðbjörg er öflugur starfskraftur.","bad_item":"Guðbjörg er öflug starfskraftur.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":311,"good_item":"Ásta er djarfur leikstjóri.","bad_item":"Ásta er djörf leikstjóri.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":312,"good_item":"Hildur er sannur vinur.","bad_item":"Hildur er sönn vinur.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":313,"good_item":"Erla er vandvirkur leiðbeinandi.","bad_item":"Erla er vandvirk leiðbeinandi.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":314,"good_item":"Ragnheiður er áreiðanlegur nágranni.","bad_item":"Ragnheiður er áreiðanleg nágranni.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":315,"good_item":"Guðný er erlendur ríkisborgari.","bad_item":"Guðný er erlend ríkisborgari.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":316,"good_item":"Lilja er vingjarnlegur bakari.","bad_item":"Lilja er vingjarnleg bakari.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":317,"good_item":"Ólöf er hæfur ljósmyndari.","bad_item":"Ólöf er hæf ljósmyndari.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":318,"good_item":"Kolbrún er reyndur bæjarstjóri.","bad_item":"Kolbrún er reynd bæjarstjóri.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":319,"good_item":"Berglind er prýðilegur sendiherra.","bad_item":"Berglind er prýðileg sendiherra.","category":"gender_np_agreement","subcategory":"female_name_masc_NP"}
+{"pairID":320,"good_item":"Jón er ógurleg mannæta.","bad_item":"Jón er ógurlegur mannæta.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":321,"good_item":"Sigurður er áhugaverð persóna.","bad_item":"Sigurður er áhugaverður persóna.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":322,"good_item":"Guðmundur er fædd barnagæla.","bad_item":"Guðmundur er fæddur barnagæla.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":323,"good_item":"Gunnar er góðlátleg sál.","bad_item":"Gunnar er góðlátlegur sál.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":324,"good_item":"Ólafur er dugleg fyrirvinna.","bad_item":"Ólafur er duglegur fyrirvinna.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":325,"good_item":"Einar er reynslumikil hjúkka.","bad_item":"Einar er reynslumikill hjúkka.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":326,"good_item":"Magnús er þvílík goðsögn.","bad_item":"Magnús er þvílíkur goðsögn.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":327,"good_item":"Kristján er ótrúleg kveif.","bad_item":"Kristján er ótrúlegur kveif.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":328,"good_item":"Stefán er fræg tilfinningavera.","bad_item":"Stefán er frægur tilfinningavera.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":329,"good_item":"Jóhann er alræmd afturganga.","bad_item":"Jóhann er alræmdur afturganga.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":330,"good_item":"Björn er vinsæl stjarna.","bad_item":"Björn er vinsæll stjarna.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":331,"good_item":"Árni er hávaxin hetja.","bad_item":"Árni er hávaxinn hetja.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":332,"good_item":"Bjarni er skemmtileg viðbót við hópinn.","bad_item":"Bjarni er skemmtilegur viðbót við hópinn.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":333,"good_item":"Helgi er hættuleg leyniskytta.","bad_item":"Helgi er hættulegur leyniskytta.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":334,"good_item":"Halldór er mikil skræfa.","bad_item":"Halldór er mikill skræfa.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":335,"good_item":"Pétur er prýðileg fyrirmynd.","bad_item":"Pétur er prýðilegur fyrirmynd.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":336,"good_item":"Arnar er óreynd fyrirsæta.","bad_item":"Arnar er óreyndur fyrirsæta.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":337,"good_item":"Kristinn er óforbetranleg fyllibytta.","bad_item":"Kristinn er óforbetranlegur fyllibytta.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":338,"good_item":"Sigurjón er undarleg týpa.","bad_item":"Sigurjón er undarlegur týpa.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":339,"good_item":"Gísli er yndisleg manneskja.","bad_item":"Gísli er yndislegur manneskja.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":340,"good_item":"Jóhannes er svakaleg svefnpurrka.","bad_item":"Jóhannes er svakalegur svefnpurrka.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":341,"good_item":"Haukur er erfið boðflenna.","bad_item":"Haukur er erfiður boðflenna.","category":"gender_np_agreement","subcategory":"male_name_fem_NP"}
+{"pairID":342,"good_item":"Eva er gott skáld.","bad_item":"Eva er góð skáld.","category":"gender_np_agreement","subcategory":"female_name_neuter_NP"}
+{"pairID":343,"good_item":"Ragnar er gott skáld.","bad_item":"Ragnar er góður skáld.","category":"gender_np_agreement","subcategory":"male_name_neuter_NP"}
+{"pairID":344,"good_item":"Hulda er gott barn.","bad_item":"Hulda er góð barn.","category":"gender_np_agreement","subcategory":"female_name_neuter_NP"}
+{"pairID":345,"good_item":"Daníel er gott barn.","bad_item":"Daníel er góður barn.","category":"gender_np_agreement","subcategory":"male_name_neuter_NP"}
+{"pairID":346,"good_item":"Sólveig er trúverðugt vitni.","bad_item":"Sólveig er trúverðug vitni.","category":"gender_np_agreement","subcategory":"female_name_neuter_NP"}
+{"pairID":347,"good_item":"Þorsteinn er trúverðugt vitni.","bad_item":"Þorsteinn er trúverðugur vitni.","category":"gender_np_agreement","subcategory":"male_name_neuter_NP"}
+{"pairID":348,"good_item":"Steinunn er saklaust fórnarlamb.","bad_item":"Steinunn er saklaus fórnarlamb.","category":"gender_np_agreement","subcategory":"female_name_neuter_NP"}
+{"pairID":349,"good_item":"Guðjón er saklaust fórnarlamb.","bad_item":"Guðjón er saklaus fórnarlamb.","category":"gender_np_agreement","subcategory":"male_name_neuter_NP"}
+{"pairID":350,"good_item":"Elísabet er auðvelt skotmark.","bad_item":"Elísabet er auðveld skotmark.","category":"gender_np_agreement","subcategory":"female_name_neuter_NP"}
+{"pairID":351,"good_item":"Páll er auðvelt skotmark.","bad_item":"Páll er auðveldur skotmark.","category":"gender_np_agreement","subcategory":"male_name_neuter_NP"}
+{"pairID":352,"good_item":"Inga er bráðefnilegt gáfnaljós.","bad_item":"Inga er bráðefnileg gáfnaljós.","category":"gender_np_agreement","subcategory":"female_name_neuter_NP"}
+{"pairID":353,"good_item":"Davíð er bráðefnilegt gáfnaljós.","bad_item":"Davíð er bráðefnilegur gáfnaljós.","category":"gender_np_agreement","subcategory":"male_name_neuter_NP"}
+{"pairID":354,"good_item":"Auður er algjört fífl.","bad_item":"Auður er algjör fífl.","category":"gender_np_agreement","subcategory":"female_name_neuter_NP"}
+{"pairID":355,"good_item":"Sveinn er algjört fífl.","bad_item":"Sveinn er algjör fífl.","category":"gender_np_agreement","subcategory":"male_name_neuter_NP"}
+{"pairID":356,"good_item":"Unnur er óttalegt kvikindi.","bad_item":"Unnur er óttaleg kvikindi.","category":"gender_np_agreement","subcategory":"female_name_neuter_NP"}
+{"pairID":357,"good_item":"Birgir er óttalegt kvikindi.","bad_item":"Birgir er óttalegur kvikindi.","category":"gender_np_agreement","subcategory":"male_name_neuter_NP"}
+{"pairID":358,"good_item":"Þórunn er rosalegt grey.","bad_item":"Þórunn er rosaleg grey.","category":"gender_np_agreement","subcategory":"female_name_neuter_NP"}
+{"pairID":359,"good_item":"Óskar er rosalegt grey.","bad_item":"Óskar er rosalegur grey.","category":"gender_np_agreement","subcategory":"male_name_neuter_NP"}
+{"pairID":360,"good_item":"Þóra er pínulítið krútt.","bad_item":"Þóra er pínulítil krútt.","category":"gender_np_agreement","subcategory":"female_name_neuter_NP"}
+{"pairID":361,"good_item":"Karl er pínulítið krútt.","bad_item":"Karl er pínulítill krútt.","category":"gender_np_agreement","subcategory":"male_name_neuter_NP"}
+{"pairID":362,"good_item":"Bryndís er dæmigert örverpi.","bad_item":"Bryndís er dæmigerð örverpi.","category":"gender_np_agreement","subcategory":"female_name_neuter_NP"}
+{"pairID":363,"good_item":"Andri er dæmigert örverpi.","bad_item":"Andri er dæmigerður örverpi.","category":"gender_np_agreement","subcategory":"male_name_neuter_NP"}
+{"pairID":364,"good_item":"Ásdís er ótrúlegt átvagl.","bad_item":"Ásdís er ótrúleg átvagl.","category":"gender_np_agreement","subcategory":"female_name_neuter_NP"}
+{"pairID":365,"good_item":"Ásgeir er ótrúlegt átvagl.","bad_item":"Ásgeir er ótrúlegur átvagl.","category":"gender_np_agreement","subcategory":"male_name_neuter_NP"}
+{"pairID":366,"good_item":"Hún er góður bílstjóri.","bad_item":"Hún er góð bílstjóri.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":367,"good_item":"Hún er hræðilegur kokkur.","bad_item":"Hún er hræðileg kokkur.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":368,"good_item":"Hún er gamall prófessor.","bad_item":"Hún er gömul prófessor.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":369,"good_item":"Hún er íslenskur rithöfundur.","bad_item":"Hún er íslensk rithöfundur.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":370,"good_item":"Hún er latur nemandi.","bad_item":"Hún er löt nemandi.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":371,"good_item":"Hún er ungur forseti.","bad_item":"Hún er ung forseti.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":372,"good_item":"Hún er nýr forritari.","bad_item":"Hún er ný forritari.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":373,"good_item":"Hún er vinsæll prestur.","bad_item":"Hún er vinsæl prestur.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":374,"good_item":"Hún er þekktur geimfari.","bad_item":"Hún er þekkt geimfari.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":375,"good_item":"Hún er fyndinn grínisti.","bad_item":"Hún er fyndin grínisti.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":376,"good_item":"Hún er umdeildur kennari.","bad_item":"Hún er umdeild kennari.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":377,"good_item":"Hún er misskilinn snillingur.","bad_item":"Hún er misskilin snillingur.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":378,"good_item":"Hún er öflugur starfskraftur.","bad_item":"Hún er öflug starfskraftur.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":379,"good_item":"Hún er djarfur leikstjóri.","bad_item":"Hún er djörf leikstjóri.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":380,"good_item":"Hún er sannur vinur.","bad_item":"Hún er sönn vinur.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":381,"good_item":"Hún er vandvirkur leiðbeinandi.","bad_item":"Hún er vandvirk leiðbeinandi.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":382,"good_item":"Hún er áreiðanlegur nágranni.","bad_item":"Hún er áreiðanleg nágranni.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":383,"good_item":"Hún er erlendur ríkisborgari.","bad_item":"Hún er erlend ríkisborgari.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":384,"good_item":"Hún er vingjarnlegur bakari.","bad_item":"Hún er vingjarnleg bakari.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":385,"good_item":"Hún er hæfur ljósmyndari.","bad_item":"Hún er hæf ljósmyndari.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":386,"good_item":"Hún er reyndur bæjarstjóri.","bad_item":"Hún er reynd bæjarstjóri.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":387,"good_item":"Hún er prýðilegur sendiherra.","bad_item":"Hún er prýðileg sendiherra.","category":"gender_np_agreement","subcategory":"female_pronoun_masc_NP"}
+{"pairID":388,"good_item":"Hann er ógurleg mannæta.","bad_item":"Hann er ógurlegur mannæta.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":389,"good_item":"Hann er áhugaverð persóna.","bad_item":"Hann er áhugaverður persóna.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":390,"good_item":"Hann er fædd barnagæla.","bad_item":"Hann er fæddur barnagæla.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":391,"good_item":"Hann er góðlátleg sál.","bad_item":"Hann er góðlátlegur sál.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":392,"good_item":"Hann er dugleg fyrirvinna.","bad_item":"Hann er duglegur fyrirvinna.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":393,"good_item":"Hann er reynslumikil hjúkka.","bad_item":"Hann er reynslumikill hjúkka.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":394,"good_item":"Hann er þvílík goðsögn.","bad_item":"Hann er þvílíkur goðsögn.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":395,"good_item":"Hann er ótrúleg kveif.","bad_item":"Hann er ótrúlegur kveif.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":396,"good_item":"Hann er fræg tilfinningavera.","bad_item":"Hann er frægur tilfinningavera.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":397,"good_item":"Hann er alræmd afturganga.","bad_item":"Hann er alræmdur afturganga.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":398,"good_item":"Hann er vinsæl stjarna.","bad_item":"Hann er vinsæll stjarna.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":399,"good_item":"Hann er hávaxin hetja.","bad_item":"Hann er hávaxinn hetja.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":400,"good_item":"Hann er skemmtileg viðbót við hópinn.","bad_item":"Hann er skemmtilegur viðbót við hópinn.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":401,"good_item":"Hann er hættuleg leyniskytta.","bad_item":"Hann er hættulegur leyniskytta.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":402,"good_item":"Hann er mikil skræfa.","bad_item":"Hann er mikill skræfa.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":403,"good_item":"Hann er prýðileg fyrirmynd.","bad_item":"Hann er prýðilegur fyrirmynd.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":404,"good_item":"Hann er óreynd fyrirsæta.","bad_item":"Hann er óreyndur fyrirsæta.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":405,"good_item":"Hann er óforbetranleg fyllibytta.","bad_item":"Hann er óforbetranlegur fyllibytta.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":406,"good_item":"Hann er undarleg týpa.","bad_item":"Hann er undarlegur týpa.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":407,"good_item":"Hann er yndisleg manneskja.","bad_item":"Hann er yndislegur manneskja.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":408,"good_item":"Hann er svakaleg svefnpurrka.","bad_item":"Hann er svakalegur svefnpurrka.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":409,"good_item":"Hann er erfið boðflenna.","bad_item":"Hann er erfiður boðflenna.","category":"gender_np_agreement","subcategory":"male_pronoun_fem_NP"}
+{"pairID":410,"good_item":"Hún er gott skáld.","bad_item":"Hún er góð skáld.","category":"gender_np_agreement","subcategory":"female_pronoun_neuter_NP"}
+{"pairID":411,"good_item":"Hann er gott skáld.","bad_item":"Hann er góður skáld.","category":"gender_np_agreement","subcategory":"male_pronoun_neuter_NP"}
+{"pairID":412,"good_item":"Hún er gott barn.","bad_item":"Hún er góð barn.","category":"gender_np_agreement","subcategory":"female_pronoun_neuter_NP"}
+{"pairID":413,"good_item":"Hann er gott barn.","bad_item":"Hann er góður barn.","category":"gender_np_agreement","subcategory":"male_pronoun_neuter_NP"}
+{"pairID":414,"good_item":"Hún er trúverðugt vitni.","bad_item":"Hún er trúverðug vitni.","category":"gender_np_agreement","subcategory":"female_pronoun_neuter_NP"}
+{"pairID":415,"good_item":"Hann er trúverðugt vitni.","bad_item":"Hann er trúverðugur vitni.","category":"gender_np_agreement","subcategory":"male_pronoun_neuter_NP"}
+{"pairID":416,"good_item":"Hún er saklaust fórnarlamb.","bad_item":"Hún er saklaus fórnarlamb.","category":"gender_np_agreement","subcategory":"female_pronoun_neuter_NP"}
+{"pairID":417,"good_item":"Hann er saklaust fórnarlamb.","bad_item":"Hann er saklaus fórnarlamb.","category":"gender_np_agreement","subcategory":"male_pronoun_neuter_NP"}
+{"pairID":418,"good_item":"Hún er auðvelt skotmark.","bad_item":"Hún er auðveld skotmark.","category":"gender_np_agreement","subcategory":"female_pronoun_neuter_NP"}
+{"pairID":419,"good_item":"Hann er auðvelt skotmark.","bad_item":"Hann er auðveldur skotmark.","category":"gender_np_agreement","subcategory":"male_pronoun_neuter_NP"}
+{"pairID":420,"good_item":"Hún er bráðefnilegt gáfnaljós.","bad_item":"Hún er bráðefnileg gáfnaljós.","category":"gender_np_agreement","subcategory":"female_pronoun_neuter_NP"}
+{"pairID":421,"good_item":"Hann er bráðefnilegt gáfnaljós.","bad_item":"Hann er bráðefnilegur gáfnaljós.","category":"gender_np_agreement","subcategory":"male_pronoun_neuter_NP"}
+{"pairID":422,"good_item":"Hún er algjört fífl.","bad_item":"Hún er algjör fífl.","category":"gender_np_agreement","subcategory":"female_pronoun_neuter_NP"}
+{"pairID":423,"good_item":"Hann er algjört fífl.","bad_item":"Hann er algjör fífl.","category":"gender_np_agreement","subcategory":"male_pronoun_neuter_NP"}
+{"pairID":424,"good_item":"Hún er óttalegt kvikindi.","bad_item":"Hún er óttaleg kvikindi.","category":"gender_np_agreement","subcategory":"female_pronoun_neuter_NP"}
+{"pairID":425,"good_item":"Hann er óttalegt kvikindi.","bad_item":"Hann er óttalegur kvikindi.","category":"gender_np_agreement","subcategory":"male_pronoun_neuter_NP"}
+{"pairID":426,"good_item":"Hún er rosalegt grey.","bad_item":"Hún er rosaleg grey.","category":"gender_np_agreement","subcategory":"female_pronoun_neuter_NP"}
+{"pairID":427,"good_item":"Hann er rosalegt grey.","bad_item":"Hann er rosalegur grey.","category":"gender_np_agreement","subcategory":"male_pronoun_neuter_NP"}
+{"pairID":428,"good_item":"Hún er pínulítið krútt.","bad_item":"Hún er pínulítil krútt.","category":"gender_np_agreement","subcategory":"female_pronoun_neuter_NP"}
+{"pairID":429,"good_item":"Hann er pínulítið krútt.","bad_item":"Hann er pínulítill krútt.","category":"gender_np_agreement","subcategory":"male_pronoun_neuter_NP"}
+{"pairID":430,"good_item":"Hún er dæmigert örverpi.","bad_item":"Hún er dæmigerð örverpi.","category":"gender_np_agreement","subcategory":"female_pronoun_neuter_NP"}
+{"pairID":431,"good_item":"Hann er dæmigert örverpi.","bad_item":"Hann er dæmigerður örverpi.","category":"gender_np_agreement","subcategory":"male_pronoun_neuter_NP"}
+{"pairID":432,"good_item":"Hún er ótrúlegt átvagl.","bad_item":"Hún er ótrúleg átvagl.","category":"gender_np_agreement","subcategory":"female_pronoun_neuter_NP"}
+{"pairID":433,"good_item":"Hann er ótrúlegt átvagl.","bad_item":"Hann er ótrúlegur átvagl.","category":"gender_np_agreement","subcategory":"male_pronoun_neuter_NP"}
+{"pairID":434,"good_item":"Hver vilt þú helst að fái verðlaunin?","bad_item":"Hvern vilt þú helst að fái verðlaunin?","category":"wh_movement_case","subcategory":"nominative"}
+{"pairID":435,"good_item":"Hver vilt þú helst að fái verðlaunin?","bad_item":"Hverjum vilt þú helst að fái verðlaunin?","category":"wh_movement_case","subcategory":"nominative"}
+{"pairID":436,"good_item":"Hver vilt þú helst að fái verðlaunin?","bad_item":"Hvers vilt þú helst að fái verðlaunin?","category":"wh_movement_case","subcategory":"nominative"}
+{"pairID":437,"good_item":"Hver halda þau að komi á eftir?","bad_item":"Hvern halda þau að komi á eftir?","category":"wh_movement_case","subcategory":"nominative"}
+{"pairID":438,"good_item":"Hver halda þau að komi á eftir?","bad_item":"Hverjum halda þau að komi á eftir?","category":"wh_movement_case","subcategory":"nominative"}
+{"pairID":439,"good_item":"Hver halda þau að komi á eftir?","bad_item":"Hvers halda þau að komi á eftir?","category":"wh_movement_case","subcategory":"nominative"}
+{"pairID":440,"good_item":"Hver er líklegt að hafi stolið kökunni úr krúsinni í gær?","bad_item":"Hvern er líklegt að hafi stolið kökunni úr krúsinni í gær?","category":"wh_movement_case","subcategory":"nominative"}
+{"pairID":441,"good_item":"Hver er líklegt að hafi stolið kökunni úr krúsinni í gær?","bad_item":"Hverjum er líklegt að hafi stolið kökunni úr krúsinni í gær?","category":"wh_movement_case","subcategory":"nominative"}
+{"pairID":442,"good_item":"Hver er líklegt að hafi stolið kökunni úr krúsinni í gær?","bad_item":"Hvers er líklegt að hafi stolið kökunni úr krúsinni í gær?","category":"wh_movement_case","subcategory":"nominative"}
+{"pairID":443,"good_item":"Hver taldir þú að væri sennilega sá rétti?","bad_item":"Hvern taldir þú að væri sennilega sá rétti?","category":"wh_movement_case","subcategory":"nominative"}
+{"pairID":444,"good_item":"Hver taldir þú að væri sennilega sá rétti?","bad_item":"Hverjum taldir þú að væri sennilega sá rétti?","category":"wh_movement_case","subcategory":"nominative"}
+{"pairID":445,"good_item":"Hver taldir þú að væri sennilega sá rétti?","bad_item":"Hvers taldir þú að væri sennilega sá rétti?","category":"wh_movement_case","subcategory":"nominative"}
+{"pairID":446,"good_item":"Hver má segja að sé heppilegasti valkosturinn?","bad_item":"Hvern má segja að sé heppilegasti valkosturinn?","category":"wh_movement_case","subcategory":"nominative"}
+{"pairID":447,"good_item":"Hver má segja að sé heppilegasti valkosturinn?","bad_item":"Hverjum má segja að sé heppilegasti valkosturinn?","category":"wh_movement_case","subcategory":"nominative"}
+{"pairID":448,"good_item":"Hver má segja að sé heppilegasti valkosturinn?","bad_item":"Hvers má segja að sé heppilegasti valkosturinn?","category":"wh_movement_case","subcategory":"nominative"}
+{"pairID":449,"good_item":"Hvern sagðist þú hafa hitt í gær?","bad_item":"Hver sagðist þú hafa hitt í gær?","category":"wh_movement_case","subcategory":"accusative"}
+{"pairID":450,"good_item":"Hvern sagðist þú hafa hitt í gær?","bad_item":"Hverjum sagðist þú hafa hitt í gær?","category":"wh_movement_case","subcategory":"accusative"}
+{"pairID":451,"good_item":"Hvern sagðist þú hafa hitt í gær?","bad_item":"Hvers sagðist þú hafa hitt í gær?","category":"wh_movement_case","subcategory":"accusative"}
+{"pairID":452,"good_item":"Hvern taldir þú að við hefðum rekist utan í?","bad_item":"Hver taldir þú að við hefðum rekist utan í?","category":"wh_movement_case","subcategory":"accusative"}
+{"pairID":453,"good_item":"Hvern taldir þú að við hefðum rekist utan í?","bad_item":"Hverjum taldir þú að við hefðum rekist utan í?","category":"wh_movement_case","subcategory":"accusative"}
+{"pairID":454,"good_item":"Hvern taldir þú að við hefðum rekist utan í?","bad_item":"Hvers taldir þú að við hefðum rekist utan í?","category":"wh_movement_case","subcategory":"accusative"}
+{"pairID":455,"good_item":"Hvern hélst þú að hann hefði talað við í gær?","bad_item":"Hver hélst þú að hann hefði talað við í gær?","category":"wh_movement_case","subcategory":"accusative"}
+{"pairID":456,"good_item":"Hvern hélst þú að hann hefði talað við í gær?","bad_item":"Hverjum hélst þú að hann hefði talað við í gær?","category":"wh_movement_case","subcategory":"accusative"}
+{"pairID":457,"good_item":"Hvern hélst þú að hann hefði talað við í gær?","bad_item":"Hvers hélst þú að hann hefði talað við í gær?","category":"wh_movement_case","subcategory":"accusative"}
+{"pairID":458,"good_item":"Hvern eigum við eiginlega að senda út í búð?","bad_item":"Hver eigum við eiginlega að senda út í búð?","category":"wh_movement_case","subcategory":"accusative"}
+{"pairID":459,"good_item":"Hvern eigum við eiginlega að senda út í búð?","bad_item":"Hverjum eigum við eiginlega að senda út í búð?","category":"wh_movement_case","subcategory":"accusative"}
+{"pairID":460,"good_item":"Hvern eigum við eiginlega að senda út í búð?","bad_item":"Hvers eigum við eiginlega að senda út í búð?","category":"wh_movement_case","subcategory":"accusative"}
+{"pairID":461,"good_item":"Hvern væri heppilegast að ræða við varðandi þetta?","bad_item":"Hver væri heppilegast að ræða við varðandi þetta?","category":"wh_movement_case","subcategory":"accusative"}
+{"pairID":462,"good_item":"Hvern væri heppilegast að ræða við varðandi þetta?","bad_item":"Hverjum væri heppilegast að ræða við varðandi þetta?","category":"wh_movement_case","subcategory":"accusative"}
+{"pairID":463,"good_item":"Hvern væri heppilegast að ræða við varðandi þetta?","bad_item":"Hvers væri heppilegast að ræða við varðandi þetta?","category":"wh_movement_case","subcategory":"accusative"}
+{"pairID":464,"good_item":"Hverjum taldir þú rétt að veita hærri laun?","bad_item":"Hver taldir þú rétt að veita hærri laun?","category":"wh_movement_case","subcategory":"dative"}
+{"pairID":465,"good_item":"Hverjum taldir þú rétt að veita hærri laun?","bad_item":"Hvern taldir þú rétt að veita hærri laun?","category":"wh_movement_case","subcategory":"dative"}
+{"pairID":466,"good_item":"Hverjum taldir þú rétt að veita hærri laun?","bad_item":"Hvers taldir þú rétt að veita hærri laun?","category":"wh_movement_case","subcategory":"dative"}
+{"pairID":467,"good_item":"Hverjum eigum við að gefa þessa bíómiða?","bad_item":"Hver eigum við að gefa þessa bíómiða?","category":"wh_movement_case","subcategory":"dative"}
+{"pairID":468,"good_item":"Hverjum eigum við að gefa þessa bíómiða?","bad_item":"Hvern eigum við að gefa þessa bíómiða?","category":"wh_movement_case","subcategory":"dative"}
+{"pairID":469,"good_item":"Hverjum eigum við að gefa þessa bíómiða?","bad_item":"Hvers eigum við að gefa þessa bíómiða?","category":"wh_movement_case","subcategory":"dative"}
+{"pairID":470,"good_item":"Hverjum hélst þú að við ætluðum að hjálpa?","bad_item":"Hver hélst þú að við ætluðum að hjálpa?","category":"wh_movement_case","subcategory":"dative"}
+{"pairID":471,"good_item":"Hverjum hélst þú að við ætluðum að hjálpa?","bad_item":"Hvern hélst þú að við ætluðum að hjálpa?","category":"wh_movement_case","subcategory":"dative"}
+{"pairID":472,"good_item":"Hverjum hélst þú að við ætluðum að hjálpa?","bad_item":"Hvers hélst þú að við ætluðum að hjálpa?","category":"wh_movement_case","subcategory":"dative"}
+{"pairID":473,"good_item":"Hverjum vilt þú funda með næst?","bad_item":"Hver vilt þú funda með næst?","category":"wh_movement_case","subcategory":"dative"}
+{"pairID":474,"good_item":"Hverjum vilt þú funda með næst?","bad_item":"Hvern vilt þú funda með næst?","category":"wh_movement_case","subcategory":"dative"}
+{"pairID":475,"good_item":"Hverjum vilt þú funda með næst?","bad_item":"Hvers vilt þú funda með næst?","category":"wh_movement_case","subcategory":"dative"}
+{"pairID":476,"good_item":"Hverjum eigum við að stefna á að sýna þetta fyrst?","bad_item":"Hver eigum við að stefna á að sýna þetta fyrst?","category":"wh_movement_case","subcategory":"dative"}
+{"pairID":477,"good_item":"Hverjum eigum við að stefna á að sýna þetta fyrst?","bad_item":"Hver eigum við að stefna á að sýna þetta fyrst?","category":"wh_movement_case","subcategory":"dative"}
+{"pairID":478,"good_item":"Hverjum eigum við að stefna á að sýna þetta fyrst?","bad_item":"Hver eigum við að stefna á að sýna þetta fyrst?","category":"wh_movement_case","subcategory":"dative"}
+{"pairID":479,"good_item":"Hvers taldir þú að hún saknaði?","bad_item":"Hver taldir þú að hún saknaði?","category":"wh_movement_case","subcategory":"genitive"}
+{"pairID":480,"good_item":"Hvers taldir þú að hún saknaði?","bad_item":"Hvern taldir þú að hún saknaði?","category":"wh_movement_case","subcategory":"genitive"}
+{"pairID":481,"good_item":"Hvers taldir þú að hún saknaði?","bad_item":"Hverjum taldir þú að hún saknaði?","category":"wh_movement_case","subcategory":"genitive"}
+{"pairID":482,"good_item":"Hvers eigum við helst að gæta?","bad_item":"Hver eigum við helst að gæta?","category":"wh_movement_case","subcategory":"genitive"}
+{"pairID":483,"good_item":"Hvers eigum við helst að gæta?","bad_item":"Hvern eigum við helst að gæta?","category":"wh_movement_case","subcategory":"genitive"}
+{"pairID":484,"good_item":"Hvers eigum við helst að gæta?","bad_item":"Hverjum eigum við helst að gæta?","category":"wh_movement_case","subcategory":"genitive"}
+{"pairID":485,"good_item":"Hvers heldur þú að hann vilji minnast?","bad_item":"Hver heldur þú að hann vilji minnast?","category":"wh_movement_case","subcategory":"genitive"}
+{"pairID":486,"good_item":"Hvers heldur þú að hann vilji minnast?","bad_item":"Hvern heldur þú að hann vilji minnast?","category":"wh_movement_case","subcategory":"genitive"}
+{"pairID":487,"good_item":"Hvers heldur þú að hann vilji minnast?","bad_item":"Hverjum heldur þú að hann vilji minnast?","category":"wh_movement_case","subcategory":"genitive"}
+{"pairID":488,"good_item":"Hvers biðuð þið eiginlega allan þennan tíma?","bad_item":"Hver biðuð þið eiginlega allan þennan tíma?","category":"wh_movement_case","subcategory":"genitive"}
+{"pairID":489,"good_item":"Hvers biðuð þið eiginlega allan þennan tíma?","bad_item":"Hvern biðuð þið eiginlega allan þennan tíma?","category":"wh_movement_case","subcategory":"genitive"}
+{"pairID":490,"good_item":"Hvers biðuð þið eiginlega allan þennan tíma?","bad_item":"Hverjum biðuð þið eiginlega allan þennan tíma?","category":"wh_movement_case","subcategory":"genitive"}
+{"pairID":491,"good_item":"Hvers heldur þú að þau hafi verið að leita?","bad_item":"Hver heldur þú að þau hafi verið að leita?","category":"wh_movement_case","subcategory":"genitive"}
+{"pairID":492,"good_item":"Hvers heldur þú að þau hafi verið að leita?","bad_item":"Hvern heldur þú að þau hafi verið að leita?","category":"wh_movement_case","subcategory":"genitive"}
+{"pairID":493,"good_item":"Hvers heldur þú að þau hafi verið að leita?","bad_item":"Hverjum heldur þú að þau hafi verið að leita?","category":"wh_movement_case","subcategory":"genitive"}
+{"pairID":494,"good_item":"Þessa bók gætir þú lesið.","bad_item":"Þessi bók gætir þú lesið.","category":"topicalization_case","subcategory":"accusative"}
+{"pairID":495,"good_item":"Þessa bók gætir þú lesið.","bad_item":"Þessari bók gætir þú lesið.","category":"topicalization_case","subcategory":"accusative"}
+{"pairID":496,"good_item":"Þessa bók gætir þú lesið.","bad_item":"Þessarar bókar gætir þú lesið.","category":"topicalization_case","subcategory":"accusative"}
+{"pairID":497,"good_item":"Þennan mann vildi ég gjarnan hitta.","bad_item":"Þessi maður vildi ég gjarnan hitta.","category":"topicalization_case","subcategory":"accusative"}
+{"pairID":498,"good_item":"Þennan mann vildi ég gjarnan hitta.","bad_item":"Þessum manni vildi ég gjarnan hitta.","category":"topicalization_case","subcategory":"accusative"}
+{"pairID":499,"good_item":"Þennan mann vildi ég gjarnan hitta.","bad_item":"Þessa manns vildi ég gjarnan hitta.","category":"topicalization_case","subcategory":"accusative"}
+{"pairID":500,"good_item":"Rauðan lit væri fallegast að hafa á veggnum.","bad_item":"Rauður litur væri fallegast að hafa á veggnum.","category":"topicalization_case","subcategory":"accusative"}
+{"pairID":501,"good_item":"Rauðan lit væri fallegast að hafa á veggnum.","bad_item":"Rauðum lit væri fallegast að hafa á veggnum.","category":"topicalization_case","subcategory":"accusative"}
+{"pairID":502,"good_item":"Rauðan lit væri fallegast að hafa á veggnum.","bad_item":"Rauðs litar væri fallegast að hafa á veggnum.","category":"topicalization_case","subcategory":"accusative"}
+{"pairID":503,"good_item":"Ýmsa muni má finna hér á safninu.","bad_item":"Ýmsir munir má finna hér á safninu.","category":"topicalization_case","subcategory":"accusative"}
+{"pairID":504,"good_item":"Ýmsa muni má finna hér á safninu.","bad_item":"Ýmsum munum má finna hér á safninu.","category":"topicalization_case","subcategory":"accusative"}
+{"pairID":505,"good_item":"Ýmsa muni má finna hér á safninu.","bad_item":"Ýmissa muna má finna hér á safninu.","category":"topicalization_case","subcategory":"accusative"}
+{"pairID":506,"good_item":"Kalda réttinn langar mig frekar í núna.","bad_item":"Kaldi rétturinn langar mig frekar í núna.","category":"topicalization_case","subcategory":"accusative"}
+{"pairID":507,"good_item":"Kalda réttinn langar mig frekar í núna.","bad_item":"Kalda réttinum langar mig frekar í núna.","category":"topicalization_case","subcategory":"accusative"}
+{"pairID":508,"good_item":"Kalda réttinn langar mig frekar í núna.","bad_item":"Kalda réttarins langar mig frekar í núna.","category":"topicalization_case","subcategory":"accusative"}
+{"pairID":509,"good_item":"Eldri systurina hef ég talað við áður.","bad_item":"Eldri systirin hef ég talað við áður.","category":"topicalization_case","subcategory":"accusative"}
+{"pairID":510,"good_item":"Eldri systurina hef ég talað við áður.","bad_item":"Eldri systurinni hef ég talað við áður.","category":"topicalization_case","subcategory":"accusative"}
+{"pairID":511,"good_item":"Eldri systurina hef ég talað við áður.","bad_item":"Eldri systurinnar hef ég talað við áður.","category":"topicalization_case","subcategory":"accusative"}
+{"pairID":512,"good_item":"Sjálfa veisluna buðum við í með litlum fyrirvara.","bad_item":"Sjálf veislan buðum við í með litlum fyrirvara.","category":"topicalization_case","subcategory":"accusative"}
+{"pairID":513,"good_item":"Sjálfa veisluna buðum við í með litlum fyrirvara.","bad_item":"Sjálfri veislunni buðum við í með litlum fyrirvara.","category":"topicalization_case","subcategory":"accusative"}
+{"pairID":514,"good_item":"Sjálfa veisluna buðum við í með litlum fyrirvara.","bad_item":"Sjálfrar veislunnar buðum við í með litlum fyrirvara.","category":"topicalization_case","subcategory":"accusative"}
+{"pairID":515,"good_item":"Þessari konu ættir þú að hjálpa.","bad_item":"Þessi kona ættir þú að hjálpa.","category":"topicalization_case","subcategory":"dative"}
+{"pairID":516,"good_item":"Þessari konu ættir þú að hjálpa.","bad_item":"Þessa konu ættir þú að hjálpa.","category":"topicalization_case","subcategory":"dative"}
+{"pairID":517,"good_item":"Þessari konu ættir þú að hjálpa.","bad_item":"Þessarar konu ættir þú að hjálpa.","category":"topicalization_case","subcategory":"dative"}
+{"pairID":518,"good_item":"Ömmu þinni skulum við gefa blómin.","bad_item":"Amma þín skulum við gefa blómin.","category":"topicalization_case","subcategory":"dative"}
+{"pairID":519,"good_item":"Ömmu þinni skulum við gefa blómin.","bad_item":"Ömmu þína skulum við gefa blómin.","category":"topicalization_case","subcategory":"dative"}
+{"pairID":520,"good_item":"Ömmu þinni skulum við gefa blómin.","bad_item":"Ömmu þinnar skulum við gefa blómin.","category":"topicalization_case","subcategory":"dative"}
+{"pairID":521,"good_item":"Þér segjum við ekki frá leyndarmálinu.","bad_item":"Þú segjum við ekki frá leyndarmálinu.","category":"topicalization_case","subcategory":"dative"}
+{"pairID":522,"good_item":"Þér segjum við ekki frá leyndarmálinu.","bad_item":"Þig segjum við ekki frá leyndarmálinu.","category":"topicalization_case","subcategory":"dative"}
+{"pairID":523,"good_item":"Þér segjum við ekki frá leyndarmálinu.","bad_item":"Þín segjum við ekki frá leyndarmálinu.","category":"topicalization_case","subcategory":"dative"}
+{"pairID":524,"good_item":"Bílnum mínum verður vonandi ekki stolið.","bad_item":"Bíllinn minn verður vonandi ekki stolið.","category":"topicalization_case","subcategory":"dative"}
+{"pairID":525,"good_item":"Bílnum mínum verður vonandi ekki stolið.","bad_item":"Bílinn minn verður vonandi ekki stolið.","category":"topicalization_case","subcategory":"dative"}
+{"pairID":526,"good_item":"Bílnum mínum verður vonandi ekki stolið.","bad_item":"Bílsins míns verður vonandi ekki stolið.","category":"topicalization_case","subcategory":"dative"}
+{"pairID":527,"good_item":"Bláa boltanum var sparkað út í buskann.","bad_item":"Blái boltinn var sparkað út í buskann.","category":"topicalization_case","subcategory":"dative"}
+{"pairID":528,"good_item":"Bláa boltanum var sparkað út í buskann.","bad_item":"Bláa boltann var sparkað út í buskann.","category":"topicalization_case","subcategory":"dative"}
+{"pairID":529,"good_item":"Bláa boltanum var sparkað út í buskann.","bad_item":"Bláa boltans var sparkað út í buskann.","category":"topicalization_case","subcategory":"dative"}
+{"pairID":530,"good_item":"Vísunni er ég löngu búinn að gleyma.","bad_item":"Vísan er ég löngu búinn að gleyma.","category":"topicalization_case","subcategory":"dative"}
+{"pairID":531,"good_item":"Vísunni er ég löngu búinn að gleyma.","bad_item":"Vísuna er ég löngu búinn að gleyma.","category":"topicalization_case","subcategory":"dative"}
+{"pairID":532,"good_item":"Vísunni er ég löngu búinn að gleyma.","bad_item":"Vísunnar er ég löngu búinn að gleyma.","category":"topicalization_case","subcategory":"dative"}
+{"pairID":533,"good_item":"Vini mínum kenndi ég að spila á gítar.","bad_item":"Vinur minn kenndi ég að spila á gítar.","category":"topicalization_case","subcategory":"dative"}
+{"pairID":534,"good_item":"Vini mínum kenndi ég að spila á gítar.","bad_item":"Vin minn kenndi ég að spila á gítar.","category":"topicalization_case","subcategory":"dative"}
+{"pairID":535,"good_item":"Vini mínum kenndi ég að spila á gítar.","bad_item":"Vinar míns kenndi ég að spila á gítar.","category":"topicalization_case","subcategory":"dative"}
+{"pairID":536,"good_item":"Hennar sakna ég mjög mikið.","bad_item":"Hún sakna ég mjög mikið.","category":"topicalization_case","subcategory":"genitive"}
+{"pairID":537,"good_item":"Hennar sakna ég mjög mikið.","bad_item":"Hana sakna ég mjög mikið.","category":"topicalization_case","subcategory":"genitive"}
+{"pairID":538,"good_item":"Hennar sakna ég mjög mikið.","bad_item":"Henni sakna ég mjög mikið.","category":"topicalization_case","subcategory":"genitive"}
+{"pairID":539,"good_item":"Þessarar stúlku verðum við að gæta vel.","bad_item":"Þessi stúlka verðum við að gæta vel.","category":"topicalization_case","subcategory":"genitive"}
+{"pairID":540,"good_item":"Þessarar stúlku verðum við að gæta vel.","bad_item":"Þessa stúlku verðum við að gæta vel.","category":"topicalization_case","subcategory":"genitive"}
+{"pairID":541,"good_item":"Þessarar stúlku verðum við að gæta vel.","bad_item":"Þessari stúlku verðum við að gæta vel.","category":"topicalization_case","subcategory":"genitive"}
+{"pairID":542,"good_item":"Lokahljómsins var beðið með eftirvæntingu.","bad_item":"Lokahljómurinn var beðið með eftirvæntingu.","category":"topicalization_case","subcategory":"genitive"}
+{"pairID":543,"good_item":"Lokahljómsins var beðið með eftirvæntingu.","bad_item":"Lokahljóminn var beðið með eftirvæntingu.","category":"topicalization_case","subcategory":"genitive"}
+{"pairID":544,"good_item":"Lokahljómsins var beðið með eftirvæntingu.","bad_item":"Lokahljómnum var beðið með eftirvæntingu.","category":"topicalization_case","subcategory":"genitive"}
+{"pairID":545,"good_item":"Nýjustu spennusögunnar naut ég í botn.","bad_item":"Nýjasta spennusagan naut ég í botn.","category":"topicalization_case","subcategory":"genitive"}
+{"pairID":546,"good_item":"Nýjustu spennusögunnar naut ég í botn.","bad_item":"Nýjustu spennusöguna naut ég í botn.","category":"topicalization_case","subcategory":"genitive"}
+{"pairID":547,"good_item":"Nýjustu spennusögunnar naut ég í botn.","bad_item":"Nýjustu spennuögunni naut ég í botn.","category":"topicalization_case","subcategory":"genitive"}
+{"pairID":548,"good_item":"Afmælisveislunnar hennar minnist ég reglulega.","bad_item":"Afmælisveislan hennar minnist ég reglulega.","category":"topicalization_case","subcategory":"genitive"}
+{"pairID":549,"good_item":"Afmælisveislunnar hennar minnist ég reglulega.","bad_item":"Afmælisveisluna hennar minnist ég reglulega.","category":"topicalization_case","subcategory":"genitive"}
+{"pairID":550,"good_item":"Afmælisveislunnar hennar minnist ég reglulega.","bad_item":"Afmælisveislunni hennar minnist ég reglulega.","category":"topicalization_case","subcategory":"genitive"}
+{"pairID":551,"good_item":"Lyklakippunnar leitaði ég út um alla íbúð.","bad_item":"Lyklakippan leitaði ég út um alla íbúð.","category":"topicalization_case","subcategory":"genitive"}
+{"pairID":552,"good_item":"Lyklakippunnar leitaði ég út um alla íbúð.","bad_item":"Lyklakippuna leitaði ég út um alla íbúð.","category":"topicalization_case","subcategory":"genitive"}
+{"pairID":553,"good_item":"Lyklakippunnar leitaði ég út um alla íbúð.","bad_item":"Lyklakippunni leitaði ég út um alla íbúð.","category":"topicalization_case","subcategory":"genitive"}
+{"pairID":554,"good_item":"Niðurstöðunnar vænti ég á þriðjudaginn.","bad_item":"Niðurstaðan vænti ég á þriðjudaginn.","category":"topicalization_case","subcategory":"genitive"}
+{"pairID":555,"good_item":"Niðurstöðunnar vænti ég á þriðjudaginn.","bad_item":"Niðurstöðuna vænti ég á þriðjudaginn.","category":"topicalization_case","subcategory":"genitive"}
+{"pairID":556,"good_item":"Niðurstöðunnar vænti ég á þriðjudaginn.","bad_item":"Niðurstöðunni vænti ég á þriðjudaginn.","category":"topicalization_case","subcategory":"genitive"}
+{"pairID":557,"good_item":"Hún heldur að ég hafi mismælt mig.","bad_item":"Hún heldur að ég hafi mismælt sig.","category":"reflexivization","subcategory":null}
+{"pairID":558,"good_item":"Hún heldur að ég hafi montað mig heldur mikið.","bad_item":"Hún heldur að ég hafi montað sig heldur mikið.","category":"reflexivization","subcategory":null}
+{"pairID":559,"good_item":"Hún vonar að ég skammist mín.","bad_item":"Hún vonar að ég skammist sín.","category":"reflexivization","subcategory":null}
+{"pairID":560,"good_item":"Hún vonar að ég flýti mér.","bad_item":"Hún vonar að ég flýti sér.","category":"reflexivization","subcategory":null}
+{"pairID":561,"good_item":"Hún vonar að ég ræski mig ekki á óheppilegum tíma.","bad_item":"Hún vonar að ég ræski sig ekki á óheppilegum tíma.","category":"reflexivization","subcategory":null}
+{"pairID":562,"good_item":"Hún heldur að ég hafi angrað sjálfan mig lengi.","bad_item":"Hún heldur að ég hafi angrað sjálfa sig lengi.","category":"reflexivization","subcategory":null}
+{"pairID":563,"good_item":"Hún heldur að ég hafi dáleitt sjálfan mig.","bad_item":"Hún heldur að ég hafi dáleitt sjálfa sig.","category":"reflexivization","subcategory":null}
+{"pairID":564,"good_item":"Hún vonar að ég hati sjálfan mig.","bad_item":"Hún vonar að ég hati sjálfa sig.","category":"reflexivization","subcategory":null}
+{"pairID":565,"good_item":"Hún vonar að ég dásami sjálfan mig.","bad_item":"Hún vonar að ég dásami sjálfa sig.","category":"reflexivization","subcategory":null}
+{"pairID":566,"good_item":"Hún vonar að ég áminni sjálfan mig fyrir brot í starfi.","bad_item":"Hún vonar að ég áminni sjálfa sig fyrir brot í starfi.","category":"reflexivization","subcategory":null}
+{"pairID":567,"good_item":"Ég talaði lengi við gömlu konuna sem kveinkaði sér á meðan.","bad_item":"Ég talaði lengi við gömlu konuna sem kveinkaði mér á meðan.","category":"reflexivization","subcategory":null}
+{"pairID":568,"good_item":"Enginn sem ég talaði við skammaðist sín neitt.","bad_item":"Enginn sem ég talaði við skammaðist mín neitt.","category":"reflexivization","subcategory":null}
+{"pairID":569,"good_item":"Ég hitti hana á kaffihúsi og gleymdi mér í spjallinu.","bad_item":"Ég hitti hana á kaffihúsi og gleymdi sér í spjallinu.","category":"reflexivization","subcategory":null}
+{"pairID":570,"good_item":"Ég sagði konunni minni að hún hefði verið að bylta sér í rúminu alla nóttina.","bad_item":"Ég sagði konunni minni að hún hefði verið að bylta mér í rúminu alla nóttina.","category":"reflexivization","subcategory":null}
+{"pairID":571,"good_item":"Ég týndi mér aðeins við lesturinn.","bad_item":"Ég týndi sér aðeins við lesturinn.","category":"reflexivization","subcategory":null}
+{"pairID":572,"good_item":"Ég fylgdist með krökkunum þar sem þau sátu inni í herbergi að dunda sér.","bad_item":"Ég fylgdist með krökkunum þar sem þau sátu inni í herbergi að dunda mér.","category":"reflexivization","subcategory":null}
+{"pairID":573,"good_item":"Ég hlustaði á hann flytja ræðu sína og vogaði mér ekki að grípa frammí.","bad_item":"Ég hlustaði á hann flytja ræðu sína og vogaði sér ekki að grípa frammí.","category":"reflexivization","subcategory":null}
+{"pairID":574,"good_item":"Ég hafði áhyggjur af því hvernig hún vann verkefnið sitt en vildi ekki skipta mér af.","bad_item":"Ég hafði áhyggjur af því hvernig hún vann verkefnið sitt en vildi ekki skipta sér af.","category":"reflexivization","subcategory":null}
+{"pairID":575,"good_item":"Ég sá hana flytja nýjasta verkið sitt en var ekki enn búinn að mynda mér skoðun á því.","bad_item":"Ég sá hana flytja nýjasta verkið sitt en var ekki enn búinn að mynda sér skoðun á því.","category":"reflexivization","subcategory":null}
+{"pairID":576,"good_item":"Ég nennti ekki að halda samræðunum við hann áfram og fór að finna mér eitthvað annað að gera.","bad_item":"Ég nennti ekki að halda samræðunum við hann áfram og fór að finna sér eitthvað annað að gera.","category":"reflexivization","subcategory":null}
+{"pairID":577,"good_item":"Ég las greinina og þú skýrsluna.","bad_item":"Ég las greinina og þú skýrslan.","category":"gapping_case","subcategory":"accusative"}
+{"pairID":578,"good_item":"Ég las greinina og þú skýrsluna.","bad_item":"Ég las greinina og þú skýrslunni.","category":"gapping_case","subcategory":"accusative"}
+{"pairID":579,"good_item":"Ég las greinina og þú skýrsluna.","bad_item":"Ég las greinina og þú skýrslunnar.","category":"gapping_case","subcategory":"accusative"}
+{"pairID":580,"good_item":"Þú borðaðir kökuna og ég kleinuhringinn.","bad_item":"Þú borðaðir kökuna og ég kleinuhringurinn.","category":"gapping_case","subcategory":"accusative"}
+{"pairID":581,"good_item":"Þú borðaðir kökuna og ég kleinuhringinn.","bad_item":"Þú borðaðir kökuna og ég kleinuhringnum.","category":"gapping_case","subcategory":"accusative"}
+{"pairID":582,"good_item":"Þú borðaðir kökuna og ég kleinuhringinn.","bad_item":"Þú borðaðir kökuna og ég kleinuhringsins.","category":"gapping_case","subcategory":"accusative"}
+{"pairID":583,"good_item":"Ég klessti hjólið og þú bílinn.","bad_item":"Ég klessti hjólið og þú bíllinn.","category":"gapping_case","subcategory":"accusative"}
+{"pairID":584,"good_item":"Ég klessti hjólið og þú bílinn.","bad_item":"Ég klessti hjólið og þú bílnum.","category":"gapping_case","subcategory":"accusative"}
+{"pairID":585,"good_item":"Ég klessti hjólið og þú bílinn.","bad_item":"Ég klessti hjólið og þú bílsins.","category":"gapping_case","subcategory":"accusative"}
+{"pairID":586,"good_item":"Ég útskýrði vandamálið og þú lausnina.","bad_item":"Ég útskýrði vandamálið og þú lausnin.","category":"gapping_case","subcategory":"accusative"}
+{"pairID":587,"good_item":"Ég útskýrði vandamálið og þú lausnina.","bad_item":"Ég útskýrði vandamálið og þú lausninni.","category":"gapping_case","subcategory":"accusative"}
+{"pairID":588,"good_item":"Ég útskýrði vandamálið og þú lausnina.","bad_item":"Ég útskýrði vandamálið og þú lausnarinnar.","category":"gapping_case","subcategory":"accusative"}
+{"pairID":589,"good_item":"Ég kaus Framsóknarflokkinn og þú Samfylkinguna.","bad_item":"Ég kaus Framsóknarflokkinn og þú Samfylkingin.","category":"gapping_case","subcategory":"accusative"}
+{"pairID":590,"good_item":"Ég kaus Framsóknarflokkinn og þú Samfylkinguna.","bad_item":"Ég kaus Framsóknarflokkinn og þú Samfylkingunni.","category":"gapping_case","subcategory":"accusative"}
+{"pairID":591,"good_item":"Ég kaus Framsóknarflokkinn og þú Samfylkinguna.","bad_item":"Ég kaus Framsóknarflokkinn og þú Samfylkingarinnar.","category":"gapping_case","subcategory":"accusative"}
+{"pairID":592,"good_item":"Þú komst með grillið og ég matinn.","bad_item":"Þú komst með grillið og ég maturinn.","category":"gapping_case","subcategory":"accusative"}
+{"pairID":593,"good_item":"Þú komst með grillið og ég matinn.","bad_item":"Þú komst með grillið og ég matnum.","category":"gapping_case","subcategory":"accusative"}
+{"pairID":594,"good_item":"Þú komst með grillið og ég matinn.","bad_item":"Þú komst með grillið og ég matarins.","category":"gapping_case","subcategory":"accusative"}
+{"pairID":595,"good_item":"Ég borgaði fyrir pennana og þú litina.","bad_item":"Ég borgaði fyrir pennana og þú litirnir.","category":"gapping_case","subcategory":"accusative"}
+{"pairID":596,"good_item":"Ég borgaði fyrir pennana og þú litina.","bad_item":"Ég borgaði fyrir pennana og þú litunum.","category":"gapping_case","subcategory":"accusative"}
+{"pairID":597,"good_item":"Ég borgaði fyrir pennana og þú litina.","bad_item":"Ég borgaði fyrir pennana og þú litanna.","category":"gapping_case","subcategory":"accusative"}
+{"pairID":598,"good_item":"Þú gleymdir pennaveskinu og ég bókinni.","bad_item":"Þú gleymdir pennaveskinu og ég bókin.","category":"gapping_case","subcategory":"dative"}
+{"pairID":599,"good_item":"Þú gleymdir pennaveskinu og ég bókinni.","bad_item":"Þú gleymdir pennaveskinu og ég bókina.","category":"gapping_case","subcategory":"dative"}
+{"pairID":600,"good_item":"Þú gleymdir pennaveskinu og ég bókinni.","bad_item":"Þú gleymdir pennaveskinu og ég bókarinnar.","category":"gapping_case","subcategory":"dative"}
+{"pairID":601,"good_item":"Ég týndi símanum og þú lyklinum.","bad_item":"Ég týndi símanum og þú lykillinn.","category":"gapping_case","subcategory":"dative"}
+{"pairID":602,"good_item":"Ég týndi símanum og þú lyklinum.","bad_item":"Ég týndi símanum og þú lykilinn.","category":"gapping_case","subcategory":"dative"}
+{"pairID":603,"good_item":"Ég týndi símanum og þú lyklinum.","bad_item":"Ég týndi símanum og þú lykilsins.","category":"gapping_case","subcategory":"dative"}
+{"pairID":604,"good_item":"Þú dreifðir saltinu og ég áburðinum.","bad_item":"Þú dreifðir saltinu og ég áburðurinn.","category":"gapping_case","subcategory":"dative"}
+{"pairID":605,"good_item":"Þú dreifðir saltinu og ég áburðinum.","bad_item":"Þú dreifðir saltinu og ég áburðinn.","category":"gapping_case","subcategory":"dative"}
+{"pairID":606,"good_item":"Þú dreifðir saltinu og ég áburðinum.","bad_item":"Þú dreifðir saltinu og ég áburðarins.","category":"gapping_case","subcategory":"dative"}
+{"pairID":607,"good_item":"Ég henti glasinu og þú disknum.","bad_item":"Ég henti glasinu og þú diskurinn.","category":"gapping_case","subcategory":"dative"}
+{"pairID":608,"good_item":"Ég henti glasinu og þú disknum.","bad_item":"Ég henti glasinu og þú diskinn.","category":"gapping_case","subcategory":"dative"}
+{"pairID":609,"good_item":"Ég henti glasinu og þú disknum.","bad_item":"Ég henti glasinu og þú disksins.","category":"gapping_case","subcategory":"dative"}
+{"pairID":610,"good_item":"Þú stýrðir bílnum og ég bátnum.","bad_item":"Þú stýrðir bílnum og ég báturinn.","category":"gapping_case","subcategory":"dative"}
+{"pairID":611,"good_item":"Þú stýrðir bílnum og ég bátnum.","bad_item":"Þú stýrðir bílnum og ég bátinn.","category":"gapping_case","subcategory":"dative"}
+{"pairID":612,"good_item":"Þú stýrðir bílnum og ég bátnum.","bad_item":"Þú stýrðir bílnum og ég bátsins.","category":"gapping_case","subcategory":"dative"}
+{"pairID":613,"good_item":"Ég fleygði umbúðunum og þú kassanum.","bad_item":"Ég fleygði umbúðunum og þú kassinn.","category":"gapping_case","subcategory":"dative"}
+{"pairID":614,"good_item":"Ég fleygði umbúðunum og þú kassanum.","bad_item":"Ég fleygði umbúðunum og þú kassann.","category":"gapping_case","subcategory":"dative"}
+{"pairID":615,"good_item":"Ég fleygði umbúðunum og þú kassanum.","bad_item":"Ég fleygði umbúðunum og þú kassans.","category":"gapping_case","subcategory":"dative"}
+{"pairID":616,"good_item":"Þú gafst kettinum að borða og ég hundinum.","bad_item":"Þú gafst kettinum að borða og ég hundurinn.","category":"gapping_case","subcategory":"dative"}
+{"pairID":617,"good_item":"Þú gafst kettinum að borða og ég hundinum.","bad_item":"Þú gafst kettinum að borða og ég hundinn.","category":"gapping_case","subcategory":"dative"}
+{"pairID":618,"good_item":"Þú gafst kettinum að borða og ég hundinum.","bad_item":"Þú gafst kettinum að borða og ég hundarins.","category":"gapping_case","subcategory":"dative"}
+{"pairID":619,"good_item":"Ég aflaði upplýsinganna og þú peninganna.","bad_item":"Ég aflaði upplýsinganna og þú peningarnir.","category":"gapping_case","subcategory":"genitive"}
+{"pairID":620,"good_item":"Ég aflaði upplýsinganna og þú peninganna.","bad_item":"Ég aflaði upplýsinganna og þú peningana.","category":"gapping_case","subcategory":"genitive"}
+{"pairID":621,"good_item":"Ég aflaði upplýsinganna og þú peninganna.","bad_item":"Ég aflaði upplýsinganna og þú peningunum.","category":"gapping_case","subcategory":"genitive"}
+{"pairID":622,"good_item":"Þú krafðist frávísunar og ég úrskurðar.","bad_item":"Þú krafðist frávísunar og ég úrskurður.","category":"gapping_case","subcategory":"genitive"}
+{"pairID":623,"good_item":"Þú krafðist frávísunar og ég úrskurðar.","bad_item":"Þú krafðist frávísunar og ég úrskurð.","category":"gapping_case","subcategory":"genitive"}
+{"pairID":624,"good_item":"Þú krafðist frávísunar og ég úrskurðar.","bad_item":"Þú krafðist frávísunar og ég úrskurði.","category":"gapping_case","subcategory":"genitive"}
+{"pairID":625,"good_item":"Þú naust aðstoðar hans og ég stuðnings hennar.","bad_item":"Þú naust aðstoðar hans og ég stuðningur hennar.","category":"gapping_case","subcategory":"genitive"}
+{"pairID":626,"good_item":"Þú naust aðstoðar hans og ég stuðnings hennar.","bad_item":"Þú naust aðstoðar hans og ég stuðning hennar.","category":"gapping_case","subcategory":"genitive"}
+{"pairID":627,"good_item":"Þú naust aðstoðar hans og ég stuðnings hennar.","bad_item":"Þú naust aðstoðar hans og ég stuðningi hennar.","category":"gapping_case","subcategory":"genitive"}
+{"pairID":628,"good_item":"Ég saknaði hans og þú hennar.","bad_item":"Ég saknaði hans og þú hún.","category":"gapping_case","subcategory":"genitive"}
+{"pairID":629,"good_item":"Ég saknaði hans og þú hennar.","bad_item":"Ég saknaði hans og þú hana.","category":"gapping_case","subcategory":"genitive"}
+{"pairID":630,"good_item":"Ég saknaði hans og þú hennar.","bad_item":"Ég saknaði hans og þú henni.","category":"gapping_case","subcategory":"genitive"}
+{"pairID":631,"good_item":"Ég þarfnaðist þín og þú mín.","bad_item":"Ég þarfnaðist þín og þú ég.","category":"gapping_case","subcategory":"genitive"}
+{"pairID":632,"good_item":"Ég þarfnaðist þín og þú mín.","bad_item":"Ég þarfnaðist þín og þú mig.","category":"gapping_case","subcategory":"genitive"}
+{"pairID":633,"good_item":"Ég þarfnaðist þín og þú mín.","bad_item":"Ég þarfnaðist þín og þú mér.","category":"gapping_case","subcategory":"genitive"}
+{"pairID":634,"good_item":"Ég gætti barnanna og þú bílsins.","bad_item":"Ég gætti barnanna og þú bíllinn.","category":"gapping_case","subcategory":"genitive"}
+{"pairID":635,"good_item":"Ég gætti barnanna og þú bílsins.","bad_item":"Ég gætti barnanna og þú bílinn.","category":"gapping_case","subcategory":"genitive"}
+{"pairID":636,"good_item":"Ég gætti barnanna og þú bílsins.","bad_item":"Ég gætti barnanna og þú bílnum.","category":"gapping_case","subcategory":"genitive"}
+{"pairID":637,"good_item":"Ég leitaði diskanna og þú kaffibollanna.","bad_item":"Ég leitaði diskanna og þú kaffibollarnir.","category":"gapping_case","subcategory":"genitive"}
+{"pairID":638,"good_item":"Ég leitaði diskanna og þú kaffibollanna.","bad_item":"Ég leitaði diskanna og þú kaffibollana.","category":"gapping_case","subcategory":"genitive"}
+{"pairID":639,"good_item":"Ég leitaði diskanna og þú kaffibollanna.","bad_item":"Ég leitaði diskanna og þú kaffibollunum.","category":"gapping_case","subcategory":"genitive"}
+{"pairID":640,"good_item":"Einn kostanna er að gera þetta.","bad_item":"Ein kostanna er að gera þetta.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":641,"good_item":"Einn kostanna er að gera þetta.","bad_item":"Eitt kostanna er að gera þetta.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":642,"good_item":"Einn valmöguleikanna er að leggja nýjan veg.","bad_item":"Ein valmöguleikanna er að leggja nýjan veg.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":643,"good_item":"Einn valmöguleikanna er að leggja nýjan veg.","bad_item":"Eitt valmöguleikanna er að leggja nýjan veg.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":644,"good_item":"Einn bílanna fór aðra leið um bæinn.","bad_item":"Ein bílanna fór aðra leið um bæinn.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":645,"good_item":"Einn bílanna fór aðra leið um bæinn.","bad_item":"Eitt bílanna fór aðra leið um bæinn.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":646,"good_item":"Einn demantanna var til sýnis í búðinni.","bad_item":"Ein demantanna var til sýnis í búðinni.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":647,"good_item":"Einn demantanna var til sýnis í búðinni.","bad_item":"Eitt demantanna var til sýnis í búðinni.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":648,"good_item":"Einn flokkanna hætti við framboð.","bad_item":"Ein flokkanna hætti við framboð.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":649,"good_item":"Einn flokkanna hætti við framboð.","bad_item":"Eitt flokkanna hætti við framboð.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":650,"good_item":"Einn diskanna virtist vera úr plasti.","bad_item":"Ein diskanna virtist vera úr plasti.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":651,"good_item":"Einn diskanna virtist vera úr plasti.","bad_item":"Eitt diskanna virtist vera úr plasti.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":652,"good_item":"Einn garðanna hafði verið í órækt.","bad_item":"Ein garðanna hafði verið í órækt.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":653,"good_item":"Einn garðanna hafði verið í órækt.","bad_item":"Eitt garðanna hafði verið í órækt.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":654,"good_item":"Einn skápanna brotnaði í skjálftanum.","bad_item":"Ein skápanna brotnaði í skjálftanum.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":655,"good_item":"Einn skápanna brotnaði í skjálftanum.","bad_item":"Eitt skápanna brotnaði í skjálftanum.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":656,"good_item":"Einn pottanna var eingöngu fyrir kartöflur.","bad_item":"Ein pottanna var eingöngu fyrir kartöflur.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":657,"good_item":"Einn pottanna var eingöngu fyrir kartöflur.","bad_item":"Eitt pottanna var eingöngu fyrir kartöflur.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":658,"good_item":"Einn steinanna lenti á þakinu.","bad_item":"Ein steinanna lenti á þakinu.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":659,"good_item":"Einn steinanna lenti á þakinu.","bad_item":"Eitt steinanna lenti á þakinu.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":660,"good_item":"Einn fulltrúanna var nýkjörinn á þingið.","bad_item":"Ein fulltrúanna var nýkjörinn á þingið.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":661,"good_item":"Einn fulltrúanna var nýkjörinn á þingið.","bad_item":"Eitt fulltrúanna var nýkjörinn á þingið.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":662,"good_item":"Einn símanna leit út fyrir að vera töluvert eldri.","bad_item":"Ein símanna leit út fyrir að vera töluvert eldri.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":663,"good_item":"Einn símanna leit út fyrir að vera töluvert eldri.","bad_item":"Eitt símanna leit út fyrir að vera töluvert eldri.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":664,"good_item":"Einn skólanna þótti fínni en hinir.","bad_item":"Ein skólanna þótti fínni en hinir.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":665,"good_item":"Einn skólanna þótti fínni en hinir.","bad_item":"Eitt skólanna þótti fínni en hinir.","category":"gender_attr_agreement","subcategory":"masc"}
+{"pairID":666,"good_item":"Ein myndanna þótti skara fram úr.","bad_item":"Einn myndanna þótti skara fram úr.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":667,"good_item":"Ein myndanna þótti skara fram úr.","bad_item":"Eitt myndanna þótti skara fram úr.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":668,"good_item":"Ein bókanna var í miklu uppáhaldi hjá mér.","bad_item":"Einn bókanna var í miklu uppáhaldi hjá mér.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":669,"good_item":"Ein bókanna var í miklu uppáhaldi hjá mér.","bad_item":"Eitt bókanna var í miklu uppáhaldi hjá mér.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":670,"good_item":"Ein nálanna fór beint í gegnum púðann.","bad_item":"Einn nálanna fór beint í gegnum púðann.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":671,"good_item":"Ein nálanna fór beint í gegnum púðann.","bad_item":"Eitt nálanna fór beint í gegnum púðann.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":672,"good_item":"Ein tauganna hafði orðið fyrir skemmdum.","bad_item":"Einn tauganna hafði orðið fyrir skemmdum.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":673,"good_item":"Ein tauganna hafði orðið fyrir skemmdum.","bad_item":"Eitt tauganna hafði orðið fyrir skemmdum.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":674,"good_item":"Ein lestanna var á eftir áætlun.","bad_item":"Einn lestanna var á eftir áætlun.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":675,"good_item":"Ein lestanna var á eftir áætlun.","bad_item":"Eitt lestanna var á eftir áætlun.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":676,"good_item":"Ein skeiðanna var úr silfri.","bad_item":"Einn skeiðanna var úr silfri.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":677,"good_item":"Ein skeiðanna var úr silfri.","bad_item":"Eitt skeiðanna var úr silfri.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":678,"good_item":"Ein hlífanna fannst ekki.","bad_item":"Einn hlífanna fannst ekki.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":679,"good_item":"Ein hlífanna fannst ekki.","bad_item":"Eitt hlífanna fannst ekki.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":680,"good_item":"Ein skeljanna hafði fundist uppi á fjalli.","bad_item":"Einn skeljanna hafði fundist uppi á fjalli.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":681,"good_item":"Ein skeljanna hafði fundist uppi á fjalli.","bad_item":"Eitt skeljanna hafði fundist uppi á fjalli.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":682,"good_item":"Ein reimanna var úr næloni.","bad_item":"Einn reimanna var úr næloni.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":683,"good_item":"Ein reimanna var úr næloni.","bad_item":"Eitt reimanna var úr næloni.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":684,"good_item":"Ein greinanna hafði áður birst á prenti.","bad_item":"Einn greinanna hafði áður birst á prenti.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":685,"good_item":"Ein greinanna hafði áður birst á prenti.","bad_item":"Eitt greinanna hafði áður birst á prenti.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":686,"good_item":"Ein grænmetisætanna var til í að smakka fiskinn.","bad_item":"Einn grænmetisætanna var til í að smakka fiskinn.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":687,"good_item":"Ein grænmetisætanna var til í að smakka fiskinn.","bad_item":"Eitt grænmetisætanna var til í að smakka fiskinn.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":688,"good_item":"Ein hillanna hafði losnað og dottið.","bad_item":"Einn hillanna hafði losnað og dottið.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":689,"good_item":"Ein hillanna hafði losnað og dottið.","bad_item":"Eitt hillanna hafði losnað og dottið.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":690,"good_item":"Ein stjarnanna skein áberandi skært.","bad_item":"Einn stjarnanna skein áberandi skært.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":691,"good_item":"Ein stjarnanna skein áberandi skært.","bad_item":"Eitt stjarnanna skein áberandi skært.","category":"gender_attr_agreement","subcategory":"fem"}
+{"pairID":692,"good_item":"Eitt greiðslukortanna virkaði ekki.","bad_item":"Einn greiðslukortanna virkaði ekki.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":693,"good_item":"Eitt greiðslukortanna virkaði ekki.","bad_item":"Ein greiðslukortanna virkaði ekki.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":694,"good_item":"Eitt hjólanna bilaði í ferðinni.","bad_item":"Einn hjólanna bilaði í ferðinni.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":695,"good_item":"Eitt hjólanna bilaði í ferðinni.","bad_item":"Ein hjólanna bilaði í ferðinni.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":696,"good_item":"Eitt glasanna var úr kristal.","bad_item":"Einn glasanna var úr kristal.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":697,"good_item":"Eitt glasanna var úr kristal.","bad_item":"Ein glasanna var úr kristal.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":698,"good_item":"Eitt úranna á það til að bila.","bad_item":"Einn úranna á það til að bila.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":699,"good_item":"Eitt úranna á það til að bila.","bad_item":"Ein úranna á það til að bila.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":700,"good_item":"Eitt eplanna lenti á gólfinu.","bad_item":"Einn eplanna lenti á gólfinu.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":701,"good_item":"Eitt eplanna lenti á gólfinu.","bad_item":"Ein eplanna lenti á gólfinu.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":702,"good_item":"Eitt verkanna lék kvartettinn standandi.","bad_item":"Einn verkanna lék kvartettinn standandi.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":703,"good_item":"Eitt verkanna lék kvartettinn standandi.","bad_item":"Ein verkanna lék kvartettinn standandi.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":704,"good_item":"Eitt blaðanna fékk ekki ríkisstyrk.","bad_item":"Einn blaðanna fékk ekki ríkisstyrk.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":705,"good_item":"Eitt blaðanna fékk ekki ríkisstyrk.","bad_item":"Ein blaðanna fékk ekki ríkisstyrk.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":706,"good_item":"Eitt ljósanna blikkaði í sífellu.","bad_item":"Einn ljósanna blikkaði í sífellu.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":707,"good_item":"Eitt ljósanna blikkaði í sífellu.","bad_item":"Ein ljósanna blikkaði í sífellu.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":708,"good_item":"Eitt sætanna hallaði undarlega.","bad_item":"Einn sætanna hallaði undarlega.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":709,"good_item":"Eitt sætanna hallaði undarlega.","bad_item":"Ein sætanna hallaði undarlega.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":710,"good_item":"Eitt húðflúranna var af stórum dreka.","bad_item":"Einn húðflúranna var af stórum dreka.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":711,"good_item":"Eitt húðflúranna var af stórum dreka.","bad_item":"Ein húðflúranna var af stórum dreka.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":712,"good_item":"Eitt verkefnanna þótti sérlega flókið.","bad_item":"Einn verkefnanna þótti sérlega flókið.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":713,"good_item":"Eitt verkefnanna þótti sérlega flókið.","bad_item":"Ein verkefnanna þótti sérlega flókið.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":714,"good_item":"Eitt fyrirtækjanna myndi líklega þurfa að loka.","bad_item":"Einn fyrirtækjanna myndi líklega þurfa að loka.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":715,"good_item":"Eitt fyrirtækjanna myndi líklega þurfa að loka.","bad_item":"Ein fyrirtækjanna myndi líklega þurfa að loka.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":716,"good_item":"Eitt erindanna fór langt fram yfir tímann.","bad_item":"Einn erindanna fór langt fram yfir tímann.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":717,"good_item":"Eitt erindanna fór langt fram yfir tímann.","bad_item":"Ein erindanna fór langt fram yfir tímann.","category":"gender_attr_agreement","subcategory":"neuter"}
+{"pairID":718,"good_item":"Við sópum aldrei gólfið.","bad_item":"Við aldrei sópum gólfið.","category":"v2","subcategory":"main_clause"}
+{"pairID":719,"good_item":"Þeir fara oft út að leika.","bad_item":"Þeir oft fara út að leika.","category":"v2","subcategory":"main_clause"}
+{"pairID":720,"good_item":"Ég drekk stundum te og stundum kaffi.","bad_item":"Ég stundum drekk te og stundum kaffi.","category":"v2","subcategory":"main_clause"}
+{"pairID":721,"good_item":"Þú nennir aldrei að koma með í bíó.","bad_item":"Þú aldrei nennir að koma með í bíó.","category":"v2","subcategory":"main_clause"}
+{"pairID":722,"good_item":"Hann keyrir sjaldan yfir hámarkshraða.","bad_item":"Hann sjaldan keyrir yfir hámarkshraða.","category":"v2","subcategory":"main_clause"}
+{"pairID":723,"good_item":"Hún talar ekki íslensku.","bad_item":"Hún ekki talar íslensku.","category":"v2","subcategory":"main_clause"}
+{"pairID":724,"good_item":"Þið megið kannski koma á morgun.","bad_item":"Þið kannski megið koma á morgun.","category":"v2","subcategory":"main_clause"}
+{"pairID":725,"good_item":"Þær fóru alltaf í sund á mánudögum.","bad_item":"Þær alltaf fóru í sund á mánudögum.","category":"v2","subcategory":"main_clause"}
+{"pairID":726,"good_item":"Þau segjast oft vera of þreytt.","bad_item":"Þau oft segjast vera of þreytt.","category":"v2","subcategory":"main_clause"}
+{"pairID":727,"good_item":"Mér finnst stundum skemmtilegt í skólanum.","bad_item":"Mér stundum finnst skemmtilegt í skólanum.","category":"v2","subcategory":"main_clause"}
+{"pairID":728,"good_item":"Það hættir kannski að rigna um helgina.","bad_item":"Það kannski hættir að rigna um helgina.","category":"v2","subcategory":"main_clause"}
+{"pairID":729,"good_item":"Ísland tapar alltaf á móti Danmörku.","bad_item":"Ísland alltaf tapar á móti Danmörku.","category":"v2","subcategory":"main_clause"}
+{"pairID":730,"good_item":"Ég nenni sjaldnast að horfa á kvöldfréttirnar.","bad_item":"Ég sjaldnast nenni að horfa á kvöldfréttirnar.","category":"v2","subcategory":"main_clause"}
+{"pairID":731,"good_item":"Mér tekst alltaf að gleyma því hvað hún heitir.","bad_item":"Mér alltaf tekst að gleyma því hvað hún heitir.","category":"v2","subcategory":"main_clause"}
+{"pairID":732,"good_item":"Ég fer ekki í búðina nema þú segir mér hvað vantar.","bad_item":"Ég ekki fer í búðina nema þú segir mér hvað vantar.","category":"v2","subcategory":"main_clause"}
+{"pairID":733,"good_item":"Á morgnana drekkur María kaffi.","bad_item":"Á morgnana María drekkur kaffi.","category":"v2","subcategory":"adverbial_plus_main_clause"}
+{"pairID":734,"good_item":"Oftast förum við saman í frí út á land.","bad_item":"Oftast við förum saman í frí út á land.","category":"v2","subcategory":"adverbial_plus_main_clause"}
+{"pairID":735,"good_item":"Í vondu veðri fara leikirnir ekki fram.","bad_item":"Í vondu veðri leikirnir fara ekki fram.","category":"v2","subcategory":"adverbial_plus_main_clause"}
+{"pairID":736,"good_item":"Um helgar spila þeir niðri í bæ.","bad_item":"Um helgar þeir spila niðri í bæ.","category":"v2","subcategory":"adverbial_plus_main_clause"}
+{"pairID":737,"good_item":"Í vinnunni tala þau ekki mikið saman.","bad_item":"Í vinnunni þau tala ekki mikið saman.","category":"v2","subcategory":"adverbial_plus_main_clause"}
+{"pairID":738,"good_item":"Stundum kemur það fyrir að skólinn þarf að loka.","bad_item":"Stundum það kemur fyrir að skólinn þarf að loka.","category":"v2","subcategory":"adverbial_plus_main_clause"}
+{"pairID":739,"good_item":"Á jólunum gefa þau alltaf skógjöf.","bad_item":"Á jólunum þau gefa alltaf skógjöf.","category":"v2","subcategory":"adverbial_plus_main_clause"}
+{"pairID":740,"good_item":"Á kaffihúsinu talaði hann lengi og hún komst ekkert að.","bad_item":"Á kaffihúsinu hann talaði lengi og hún komst ekkert að.","category":"v2","subcategory":"adverbial_plus_main_clause"}
+{"pairID":741,"good_item":"Fyrir áramót var hún dugleg að hlaupa.","bad_item":"Fyrir áramót hún var dugleg að hlaupa.","category":"v2","subcategory":"adverbial_plus_main_clause"}
+{"pairID":742,"good_item":"Eftir að nýja sjónvarpið kom eru krakkarnir miklu kátari.","bad_item":"Eftir að nýja sjónvarpið kom krakkarnir eru miklu kátari.","category":"v2","subcategory":"adverbial_plus_main_clause"}
+{"pairID":743,"good_item":"Á tímum sem þessum verðum við að muna að standa saman.","bad_item":"Á tímum sem þessum við verðum að muna að standa saman.","category":"v2","subcategory":"adverbial_plus_main_clause"}
+{"pairID":744,"good_item":"Þegar klukkan var orðin margt fóru þau heim til sín.","bad_item":"Þegar klukkan var orðin margt þau fóru heim til sín.","category":"v2","subcategory":"adverbial_plus_main_clause"}
+{"pairID":745,"good_item":"Á góðviðrisdögum fer fjölskyldan oft í göngu í fjallshlíðinni.","bad_item":"Á góðviðrisdögum fjölskyldan fer oft í göngu í fjallshlíðinni.","category":"v2","subcategory":"adverbial_plus_main_clause"}
+{"pairID":746,"good_item":"Í stefnuræðunni þótti forsetinn ekki koma vel fyrir.","bad_item":"Í stefnuræðunni forsetinn þótti ekki koma vel fyrir.","category":"v2","subcategory":"adverbial_plus_main_clause"}
+{"pairID":747,"good_item":"Eftir vinnu þarf ég að drífa mig heim til að sleppa við umferðina.","bad_item":"Eftir vinnu ég þarf að drífa mig heim til að sleppa við umferðina.","category":"v2","subcategory":"adverbial_plus_main_clause"}
+{"pairID":748,"good_item":"Ég gleymdi að þau hafa aldrei farið til útlanda.","bad_item":"Ég gleymdi að þau aldrei hafa farið til útlanda.","category":"v2","subcategory":"embedded_that_clause"}
+{"pairID":749,"good_item":"Ég held að Magnús borði ekki kjöt.","bad_item":"Ég held að Magnús ekki borði kjöt.","category":"v2","subcategory":"embedded_that_clause"}
+{"pairID":750,"good_item":"Ég veit ekki af hverju hún fær sér alltaf kleinu í morgunmat.","bad_item":"Ég veit ekki af hverju hún alltaf fær sér kleinu í morgunmat.","category":"v2","subcategory":"embedded_that_clause"}
+{"pairID":751,"good_item":"Jón spurði hvort Guðrún færi stundum í sund.","bad_item":"Jón spurði hvort Guðrún stundum færi í sund.","category":"v2","subcategory":"embedded_that_clause"}
+{"pairID":752,"good_item":"Okkur fannst að krakkarnir væru oftast vaknaðir of snemma.","bad_item":"Okkur fannst að krakkarnir oftast væru vaknaðir of snemma.","category":"v2","subcategory":"embedded_that_clause"}
+{"pairID":753,"good_item":"Í bókinni kom fram að ráðherrann hefði sjaldan verið sakaður um spillingu.","bad_item":"Í bókinni kom fram að ráðherrann sjaldan hefði verið sakaður um spillingu.","category":"v2","subcategory":"embedded_that_clause"}
+{"pairID":754,"good_item":"Margir sögðu að þeim kæmi ekki vel saman.","bad_item":"Margir sögðu að þeim ekki kæmi vel saman.","category":"v2","subcategory":"embedded_that_clause"}
+{"pairID":755,"good_item":"Hann sagðist ekki vita hvort hann gleymdi oft að taka lyfin sín.","bad_item":"Hann sagðist ekki vita hvort hann oft gleymdi að taka lyfin sín.","category":"v2","subcategory":"embedded_that_clause"}
+{"pairID":756,"good_item":"Heyrst hefur að kennarinn mæti aldrei á réttum tíma í fyrstu kennslustund.","bad_item":"Heyrst hefur að kennarinn aldrei mæti á réttum tíma í fyrstu kennslustund.","category":"v2","subcategory":"embedded_that_clause"}
+{"pairID":757,"good_item":"Ömmu minni þótti skrítið að afi bónaði alltaf bílinn um helgar.","bad_item":"Ömmu minni þótti skrítið að afi alltaf bónaði bílinn um helgar.","category":"v2","subcategory":"embedded_that_clause"}
+{"pairID":758,"good_item":"Þau þóttust vita að hann myndi ekki mæta á fundinn.","bad_item":"Þau þóttust vita að hann ekki myndi mæta á fundinn.","category":"v2","subcategory":"embedded_that_clause"}
+{"pairID":759,"good_item":"Ég held að Stebbi hafi ekki þvegið gólfið.","bad_item":"Ég held að Stebbi ekki hafi þvegið gólfið.","category":"v2","subcategory":"embedded_that_clause"}
+{"pairID":760,"good_item":"Hún spurði hvort þeir hefðu alltaf verið hræddir við mýs.","bad_item":"Hún spurði hvort þeir alltaf hefðu verið hræddir við mýs.","category":"v2","subcategory":"embedded_that_clause"}
+{"pairID":761,"good_item":"Kennarinn segir að Ásgrímur hafi ekki lesið bókina.","bad_item":"Kennarinn segir að Ásgrímur ekki hafi lesið bókina.","category":"v2","subcategory":"embedded_that_clause"}
+{"pairID":762,"good_item":"Mig dreymdi að ég hefði aldrei komið til útlanda.","bad_item":"Mig dreymdi að ég aldrei hefði komið til útlanda.","category":"v2","subcategory":"embedded_that_clause"}
+{"pairID":763,"good_item":"Vala tók bókina svo að Haraldur gat ekki lesið hana.","bad_item":"Vala tók bókina svo að Haraldur ekki gat lesið hana.","category":"v2","subcategory":"embedded_adverbial_clause"}
+{"pairID":764,"good_item":"Hann fór alltaf snemma af spilakvöldi þegar honum gekk ekki vel.","bad_item":"Hann fór alltaf snemma af spilakvöldi þegar honum ekki gekk vel.","category":"v2","subcategory":"embedded_adverbial_clause"}
+{"pairID":765,"good_item":"Stelpurnar léku sér yfirleitt saman á leikskólanum þótt þær færu stundum að rífast.","bad_item":"Stelpurnar léku sér yfirleitt saman á leikskólanum þótt þær stundum færu að rífast.","category":"v2","subcategory":"embedded_adverbial_clause"}
+{"pairID":766,"good_item":"Pabbi tognaði í gær þannig að hann kemst ekki með í skíðaferðina.","bad_item":"Pabbi tognaði í gær þannig að hann ekki kemst með í skíðaferðina.","category":"v2","subcategory":"embedded_adverbial_clause"}
+{"pairID":767,"good_item":"Þau mega mæta í partíið ef þau verða ekki með læti.","bad_item":"Þau mega mæta í partíið ef þau ekki verða með læti.","category":"v2","subcategory":"embedded_adverbial_clause"}
+{"pairID":768,"good_item":"Kennarinn skammaði allan bekkinn af því að þau mættu oft seint á morgnana.","bad_item":"Kennarinn skammaði allan bekkinn af því að þau oft mættu seint á morgnana.","category":"v2","subcategory":"embedded_adverbial_clause"}
+{"pairID":769,"good_item":"Við hreinsuðum laufin frá niðurfallinu til þess að það flæddi ekki inn í óveðrinu.","bad_item":"Við hreinsuðum laufin frá niðurfallinu til þess að það ekki flæddi inn í óveðrinu.","category":"v2","subcategory":"embedded_adverbial_clause"}
+{"pairID":770,"good_item":"Mér finnst eins og hann skilji ekki það sem ég er að segja.","bad_item":"Mér finnst eins og hann ekki skilji það sem ég er að segja.","category":"v2","subcategory":"embedded_adverbial_clause"}
+{"pairID":771,"good_item":"Foreldrar mínir höfðu ekki mikið milli handanna þannig að við fórum sjaldan í frí.","bad_item":"Foreldrar mínir höfðu ekki mikið milli handanna þannig að við sjaldan fórum í frí.","category":"v2","subcategory":"embedded_adverbial_clause"}
+{"pairID":772,"good_item":"Karl hellti venjulega upp á kaffið af því að hann var oftast mættur á undan öllum öðrum.","bad_item":"Karl hellti venjulega upp á kaffið af því að hann oftast var mættur á undan öllum öðrum.","category":"v2","subcategory":"embedded_adverbial_clause"}
+{"pairID":773,"good_item":"Maður vinnur leikinn ef maður nær oftast að taka slaginn.","bad_item":"Maður vinnur leikinn ef maður oftast nær að taka slaginn.","category":"v2","subcategory":"embedded_adverbial_clause"}
+{"pairID":774,"good_item":"Komdu á bílnum að sækja okkur svo að við þurfum ekki að taka strætó heim.","bad_item":"Komdu á bílnum að sækja okkur svo að við ekki þurfum að taka strætó heim.","category":"v2","subcategory":"embedded_adverbial_clause"}
+{"pairID":775,"good_item":"Ég mæti stundum seint þó ég vakni alltaf á réttum tíma.","bad_item":"Ég mæti stundum seint þó ég alltaf vakni á réttum tíma.","category":"v2","subcategory":"embedded_adverbial_clause"}
+{"pairID":776,"good_item":"Strákurinn varð leiður þegar afi hans mætti ekki í afmælisveisluna.","bad_item":"Strákurinn varð leiður þegar afi hans ekki mætti í afmælisveisluna.","category":"v2","subcategory":"embedded_adverbial_clause"}
+{"pairID":777,"good_item":"Við keyrðum hringinn í fríinu eins og við gerum oftast á sumrin.","bad_item":"Við keyrðum hringinn í fríinu eins og við oftast gerum á sumrin.","category":"v2","subcategory":"embedded_adverbial_clause"}
+{"pairID":778,"good_item":"Hann missti af strætó og mætti allt of seint í skólann.","bad_item":"Hann missti af strætó og mætti allt of seint í skólanum.","category":"stationary_movement","subcategory":"masc_movement"}
+{"pairID":779,"good_item":"Þau hoppuðu beint upp í bílinn og keyrðu burt.","bad_item":"Þau hoppuðu beint upp í bílnum og keyrðu burt.","category":"stationary_movement","subcategory":"masc_movement"}
+{"pairID":780,"good_item":"Það er varla annað hægt en að fá þetta lag á heilann.","bad_item":"Það er varla annað hægt en að fá þetta lag á heilanum.","category":"stationary_movement","subcategory":"masc_movement"}
+{"pairID":781,"good_item":"Maður ýtir bara á einn takka og kaffið mætir beint í bollann.","bad_item":"Maður ýtir bara á einn takka og kaffið mætir beint í bollanum.","category":"stationary_movement","subcategory":"masc_movement"}
+{"pairID":782,"good_item":"Ef barninu hrakar, þá er það bara beinustu leið á spítalann.","bad_item":"Ef barninu hrakar, þá er það bara beinustu leið á spítalanum.","category":"stationary_movement","subcategory":"masc_movement"}
+{"pairID":783,"good_item":"Ég borgaði með símanum og setti hann strax aftur í vasann.","bad_item":"Ég borgaði með símanum og setti hann strax aftur í vasanum.","category":"stationary_movement","subcategory":"masc_movement"}
+{"pairID":784,"good_item":"Klukkan var löngu orðin átta þegar við komum loksins á staðinn.","bad_item":"Klukkan var löngu orðin átta þegar við komum loksins á staðnum.","category":"stationary_movement","subcategory":"masc_movement"}
+{"pairID":785,"good_item":"Því næst setur maður laukinn í pottinn og hrærir vel.","bad_item":"Því næst setur maður laukinn í pottinum og hrærir vel.","category":"stationary_movement","subcategory":"masc_movement"}
+{"pairID":786,"good_item":"En ef maður er búinn að vera óþekkur, er aldrei að vita nema maður fái kartöflu í skóinn.","bad_item":"En ef maður er búinn að vera óþekkur, er aldrei að vita nema maður fái kartöflu í skónum.","category":"stationary_movement","subcategory":"masc_movement"}
+{"pairID":787,"good_item":"Þá laust þessari hugmynd skyndilega í kollinn á mér.","bad_item":"Þá laust þessari hugmynd skyndilega í kollinum á mér.","category":"stationary_movement","subcategory":"masc_movement"}
+{"pairID":788,"good_item":"Ég þarf að leggja af stað núna ef ég ætla að labba alla leið í bæinn.","bad_item":"Ég þarf að leggja af stað núna ef ég ætla að labba alla leið í bænum.","category":"stationary_movement","subcategory":"masc_movement"}
+{"pairID":789,"good_item":"Hann sagðist aðeins ætla að skjótast á barinn og koma svo að hitta okkur.","bad_item":"Hann sagðist aðeins ætla að skjótast á barnum og koma svo að hitta okkur.","category":"stationary_movement","subcategory":"masc_movement"}
+{"pairID":790,"good_item":"Allt sem maður sturtar niður ferðast beinustu leið í sjóinn.","bad_item":"Allt sem maður sturtar niður ferðast beinustu leið í sjónum.","category":"stationary_movement","subcategory":"masc_movement"}
+{"pairID":791,"good_item":"Hún kíkir oftast aðeins í bókina fyrir háttinn.","bad_item":"Hún kíkir oftast aðeins í bókinni fyrir háttinn.","category":"stationary_movement","subcategory":"fem_movement"}
+{"pairID":792,"good_item":"Mig langaði bara alls ekki að fá þetta á samviskuna.","bad_item":"Mig langaði bara alls ekki að fá þetta á samviskunni.","category":"stationary_movement","subcategory":"fem_movement"}
+{"pairID":793,"good_item":"Passaðu þig bara að hella ekki vatni á tölvuna.","bad_item":"Passaðu þig bara að hella ekki vatni á tölvunni.","category":"stationary_movement","subcategory":"fem_movement"}
+{"pairID":794,"good_item":"Berið kremið jafnt og þétt á húðina sem brann.","bad_item":"Berið kremið jafnt og þétt á húðinni sem brann.","category":"stationary_movement","subcategory":"fem_movement"}
+{"pairID":795,"good_item":"Má ekki bæta smá salti í súpuna?","bad_item":"Má ekki bæta smá salti í súpunni?","category":"stationary_movement","subcategory":"fem_movement"}
+{"pairID":796,"good_item":"Klukkan hvað ert þú yfirleitt lögð af stað í vinnuna á morgnana?","bad_item":"Klukkan hvað ert þú yfirleitt lögð af stað í vinnunni á morgnana?","category":"stationary_movement","subcategory":"fem_movement"}
+{"pairID":797,"good_item":"Hvað segir þú um að kíkja með krakkana í Perluna um helgina?","bad_item":"Hvað segir þú um að kíkja með krakkana í Perlunni um helgina?","category":"stationary_movement","subcategory":"fem_movement"}
+{"pairID":798,"good_item":"Ert þú búinn að setja inngangskafla í greinina?","bad_item":"Ert þú búinn að setja inngangskafla í greininni?","category":"stationary_movement","subcategory":"fem_movement"}
+{"pairID":799,"good_item":"Settu þetta endilega efst upp á bókahilluna fyrir mig.","bad_item":"Settu þetta endilega efst upp á bókahillunni fyrir mig.","category":"stationary_movement","subcategory":"fem_movement"}
+{"pairID":800,"good_item":"Ég þarf aðeins að skjótast í búðina af því að það vantar hvítlauk.","bad_item":"Ég þarf aðeins að skjótast í búðinni af því að það vantar hvítlauk.","category":"stationary_movement","subcategory":"fem_movement"}
+{"pairID":801,"good_item":"Skóbúðin flutti víst úr miðbænum í Kringluna.","bad_item":"Skóbúðin flutti víst úr miðbænum í Kringlunni.","category":"stationary_movement","subcategory":"fem_movement"}
+{"pairID":802,"good_item":"Værir þú til í að fylla á vatnsflöskuna fyrir mig?","bad_item":"Værir þú til í að fylla á vatnsflöskunni fyrir mig?","category":"stationary_movement","subcategory":"fem_movement"}
+{"pairID":803,"good_item":"Við erum að fara út á morgun en erum ekki ennþá búin að pakka í töskuna.","bad_item":"Við erum að fara út á morgun en erum ekki ennþá búin að pakka í töskunni.","category":"stationary_movement","subcategory":"fem_movement"}
+{"pairID":804,"good_item":"Hvað segir þú um að við röltum í bakaríið fyrst það er svona gott veður?","bad_item":"Hvað segir þú um að við röltum í bakaríinu fyrst það er svona gott veður?","category":"stationary_movement","subcategory":"neuter_movement"}
+{"pairID":805,"good_item":"Það fer bráðum að verða of seint að skrá sig á prjónanámskeiðið.","bad_item":"Það fer bráðum að verða of seint að skrá sig á prjónanámskeiðinu.","category":"stationary_movement","subcategory":"neuter_movement"}
+{"pairID":806,"good_item":"Ég kemst ekki á netið í augnablikinu af því að það er rafmagnslaust hjá mér.","bad_item":"Ég kemst ekki á netinu í augnablikinu af því að það er rafmagnslaust hjá mér.","category":"stationary_movement","subcategory":"neuter_movement"}
+{"pairID":807,"good_item":"Hún segist geta verið komin á kaffihúsið eftir hálftíma.","bad_item":"Hún segist geta verið komin á kaffihúsinu eftir hálftíma.","category":"stationary_movement","subcategory":"neuter_movement"}
+{"pairID":808,"good_item":"Ég hugsa að það sé best fyrir hann að fleygja sér í rúmið um leið og hann kemur heim.","bad_item":"Ég hugsa að það sé best fyrir hann að fleygja sér í rúminu um leið og hann kemur heim.","category":"stationary_movement","subcategory":"neuter_movement"}
+{"pairID":809,"good_item":"Við getum flutt eldri stelpuna í nýja herbergið þegar hún er orðin nógu stór.","bad_item":"Við getum flutt eldri stelpuna í nýja herberginu þegar hún er orðin nógu stór.","category":"stationary_movement","subcategory":"neuter_movement"}
+{"pairID":810,"good_item":"Settu bara ryksuguna undir sjónvarpið þegar þú ert búinn.","bad_item":"Settu bara ryksuguna undir sjónvarpinu þegar þú ert búinn.","category":"stationary_movement","subcategory":"neuter_movement"}
+{"pairID":811,"good_item":"Ástarengill hafði greinilega hæft þau í hjartað með örvum sínum.","bad_item":"Ástarengill hafði greinilega hæft þau í hjartanu með örvum sínum.","category":"stationary_movement","subcategory":"neuter_movement"}
+{"pairID":812,"good_item":"Við systkinin skrifuðum saman minningargrein og sendum hana í Morgunblaðið.","bad_item":"Við systkinin skrifuðum saman minningargrein og sendum hana í Morgunblaðinu.","category":"stationary_movement","subcategory":"neuter_movement"}
+{"pairID":813,"good_item":"Hann hrasaði og rak sig utan í skrifborðið.","bad_item":"Hann hrasaði og rak sig utan í skrifborðinu.","category":"stationary_movement","subcategory":"neuter_movement"}
+{"pairID":814,"good_item":"Hver þorir að hlaupa út í vatnið?","bad_item":"Hver þorir að hlaupa út í vatninu?","category":"stationary_movement","subcategory":"neuter_movement"}
+{"pairID":815,"good_item":"Mamma sendi oft lesendabréf í tímaritið.","bad_item":"Mamma sendi oft lesendabréf í tímaritinu.","category":"stationary_movement","subcategory":"neuter_movement"}
+{"pairID":816,"good_item":"Við fórum oft í leik út í garði þar sem við áttum að reyna að kasta steinum upp á þakið.","bad_item":"Við fórum oft í leik út í garði þar sem við áttum að reyna að kasta steinum upp á þakinu.","category":"stationary_movement","subcategory":"neuter_movement"}
+{"pairID":817,"good_item":"Systkinunum hafði alltaf gengið vel í skólanum.","bad_item":"Systkinunum hafði alltaf gengið vel í skólann.","category":"stationary_movement","subcategory":"masc_stationary"}
+{"pairID":818,"good_item":"Það sást verulega á bílnum eftir áreksturinn.","bad_item":"Það sást verulega á bílinn eftir áreksturinn.","category":"stationary_movement","subcategory":"masc_stationary"}
+{"pairID":819,"good_item":"Ég er búinn að vera með þetta lag á heilanum í allan morgunn.","bad_item":"Ég er búinn að vera með þetta lag á heilann í allan morgunn.","category":"stationary_movement","subcategory":"masc_stationary"}
+{"pairID":820,"good_item":"Þegar ég helli upp á te finnst mér alltaf best að hafa pokann áfram í bollanum.","bad_item":"Þegar ég helli upp á te finnst mér alltaf best að hafa pokann áfram í bollann.","category":"stationary_movement","subcategory":"masc_stationary"}
+{"pairID":821,"good_item":"Mamma þurfti oft að vinna lengi frameftir á spítalanum.","bad_item":"Mamma þurfti oft að vinna lengi frameftir á spítalann.","category":"stationary_movement","subcategory":"masc_stationary"}
+{"pairID":822,"good_item":"Nenniru svo að muna að vökva blómin í vasanum?","bad_item":"Nenniru svo að muna að vökva blómin í vasann?","category":"stationary_movement","subcategory":"masc_stationary"}
+{"pairID":823,"good_item":"Verður þú á staðnum þegar hljómsveitin á að byrja?","bad_item":"Verður þú á staðinn þegar hljómsveitin á að byrja?","category":"stationary_movement","subcategory":"masc_stationary"}
+{"pairID":824,"good_item":"Það ætti að vera nóg af afgangssúpu í pottinum.","bad_item":"Það ætti að vera nóg af afgangssúpu í pottinn.","category":"stationary_movement","subcategory":"masc_stationary"}
+{"pairID":825,"good_item":"Þetta er eins og að ganga um með steinvölu í skónum allan daginn.","bad_item":"Þetta er eins og að ganga um með steinvölu í skóinn allan daginn.","category":"stationary_movement","subcategory":"masc_stationary"}
+{"pairID":826,"good_item":"Það er alltaf hægt að treysta á að hann sé með einhverjar skrítnar hugmyndir í kollinum.","bad_item":"Það er alltaf hægt að treysta á að hann sé með einhverjar skrítnar hugmyndir í kollinn.","category":"stationary_movement","subcategory":"masc_stationary"}
+{"pairID":827,"good_item":"Það er stefnt á að opna nýtt kaffihús í bænum í haust.","bad_item":"Það er stefnt á að opna nýtt kaffihús í bæinn í haust.","category":"stationary_movement","subcategory":"masc_stationary"}
+{"pairID":828,"good_item":"Maður finnur hann yfirleitt á barnum um helgar.","bad_item":"Maður finnur hann yfirleitt á barinn um helgar.","category":"stationary_movement","subcategory":"masc_stationary"}
+{"pairID":829,"good_item":"Getur þú nefnt dýr sem á heima í sjónum?","bad_item":"Getur þú nefnt dýr sem á heima í sjóinn?","category":"stationary_movement","subcategory":"masc_stationary"}
+{"pairID":830,"good_item":"Allt sem þú þarft að vita stendur fremst í bókinni.","bad_item":"Allt sem þú þarft að vita stendur fremst í bókina.","category":"stationary_movement","subcategory":"fem_stationary"}
+{"pairID":831,"good_item":"Það getur verið erfitt að vera með svona lagað á samviskunni.","bad_item":"Það getur verið erfitt að vera með svona lagað á samviskuna.","category":"stationary_movement","subcategory":"fem_stationary"}
+{"pairID":832,"good_item":"Ég trúði því ekki hvað bróðir minn var með mikið efni á tölvunni.","bad_item":"Ég trúði því ekki hvað bróðir minn var með mikið efni á tölvuna.","category":"stationary_movement","subcategory":"fem_stationary"}
+{"pairID":833,"good_item":"Það virtist vera eitthvað glimmer í kreminu sem hún var með á húðinni.","bad_item":"Það virtist vera eitthvað glimmer í kreminu sem hún var með á húðina.","category":"stationary_movement","subcategory":"fem_stationary"}
+{"pairID":834,"good_item":"Það var greinilega eitthvað mjög óvenjulegt krydd í súpunni.","bad_item":"Það var greinilega eitthvað mjög óvenjulegt krydd í súpuna.","category":"stationary_movement","subcategory":"fem_stationary"}
+{"pairID":835,"good_item":"Í vinnunni átti hann erfitt með að einbeita sér.","bad_item":"Í vinnuna átti hann erfitt með að einbeita sér.","category":"stationary_movement","subcategory":"fem_stationary"}
+{"pairID":836,"good_item":"Hvað eigum við svo að gera í Perlunni allan daginn?","bad_item":"Hvað eigum við svo að gera í Perluna allan daginn?","category":"stationary_movement","subcategory":"fem_stationary"}
+{"pairID":837,"good_item":"Það var einmitt komið inn á þetta í greininni sem ég las í gær.","bad_item":"Það var einmitt komið inn á þetta í greinina sem ég las í gær.","category":"stationary_movement","subcategory":"fem_stationary"}
+{"pairID":838,"good_item":"Klósettpappírinn er geymdur ofan á bókahillunni.","bad_item":"Klósettpappírinn er geymdur ofan á bókahilluna.","category":"stationary_movement","subcategory":"fem_stationary"}
+{"pairID":839,"good_item":"Ég þarf aðeins að útrétta í búðinni og svo kem ég heim.","bad_item":"Ég þarf aðeins að útrétta í búðina og svo kem ég heim.","category":"stationary_movement","subcategory":"fem_stationary"}
+{"pairID":840,"good_item":"Ég kem svo og hitti þig í Kringlunni eftir svona hálftíma.","bad_item":"Ég kem svo og hitti þig í Kringluna eftir svona hálftíma.","category":"stationary_movement","subcategory":"fem_stationary"}
+{"pairID":841,"good_item":"Er eitthvað eftir í vatnsflöskunni?","bad_item":"Er eitthvað eftir í vatnsflöskuna?","category":"stationary_movement","subcategory":"fem_stationary"}
+{"pairID":842,"good_item":"Ég leitaði og leitaði í töskunni en fann ekki veskið mitt.","bad_item":"Ég leitaði og leitaði í töskuna en fann ekki veskið mitt.","category":"stationary_movement","subcategory":"fem_stationary"}
+{"pairID":843,"good_item":"Í bakaríinu er hægt að kaupa svo girnilega snúða.","bad_item":"Í bakaríið er hægt að kaupa svo girnilega snúða.","category":"stationary_movement","subcategory":"neuter_stationary"}
+{"pairID":844,"good_item":"Systir mín lærði allt þetta á prjónanámskeiðinu.","bad_item":"Systir mín lærði allt þetta á prjónanámskeiðið.","category":"stationary_movement","subcategory":"neuter_stationary"}
+{"pairID":845,"good_item":"Hvernig væri að skella sér út í göngutúr frekar en að hanga á netinu allan daginn?","bad_item":"Hvernig væri að skella sér út í göngutúr frekar en að hanga á netið allan daginn?","category":"stationary_movement","subcategory":"neuter_stationary"}
+{"pairID":846,"good_item":"Eigum við að hittast á kaffihúsinu eftir vinnu?","bad_item":"Eigum við að hittast á kaffihúsið eftir vinnu?","category":"stationary_movement","subcategory":"neuter_stationary"}
+{"pairID":847,"good_item":"Þau fundu loksins skítugu sokkana undir rúminu.","bad_item":"Þau fundu loksins skítugu sokkana undir rúmið.","category":"stationary_movement","subcategory":"neuter_stationary"}
+{"pairID":848,"good_item":"Svaladyrnar eru vinstra megin í herberginu.","bad_item":"Svaladyrnar eru vinstra megin í herbergið.","category":"stationary_movement","subcategory":"neuter_stationary"}
+{"pairID":849,"good_item":"Hvers vegna er aldrei neitt skemmtilegt að horfa á í sjónvarpinu?","bad_item":"Hvers vegna er aldrei neitt skemmtilegt að horfa á í sjónvarpið?","category":"stationary_movement","subcategory":"neuter_stationary"}
+{"pairID":850,"good_item":"Innst í hjartanu vissi barnið að þetta væri ekki satt.","bad_item":"Innst í hjartað vissi barnið að þetta væri ekki satt.","category":"stationary_movement","subcategory":"neuter_stationary"}
+{"pairID":851,"good_item":"Amma hafði fyrst lesið fréttina í Morgunblaðinu.","bad_item":"Amma hafði fyrst lesið fréttina í Morgunblaðið.","category":"stationary_movement","subcategory":"neuter_stationary"}
+{"pairID":852,"good_item":"Bókin er á skrifborðinu vinstra megin.","bad_item":"Bókin er á skrifborðið vinstra megin.","category":"stationary_movement","subcategory":"neuter_stationary"}
+{"pairID":853,"good_item":"Lífríkið í vatninu þykir mjög merkilegt.","bad_item":"Lífríkið í vatnið þykir mjög merkilegt.","category":"stationary_movement","subcategory":"neuter_stationary"}
+{"pairID":854,"good_item":"Henni fannst alltaf skemmtilegast að skoða myndirnar í tímaritinu.","bad_item":"Henni fannst alltaf skemmtilegast að skoða myndirnar í tímaritið.","category":"stationary_movement","subcategory":"neuter_stationary"}
+{"pairID":855,"good_item":"Kötturinn sést ekki lengur en er sennilega fastur uppi á þakinu.","bad_item":"Kötturinn sést ekki lengur en er sennilega fastur uppi á þakið.","category":"stationary_movement","subcategory":"neuter_stationary"}
+{"pairID":856,"good_item":"skipunarsöngur","bad_item":"skipunsöngur","category":"compounding","subcategory":"un"}
+{"pairID":857,"good_item":"bestunarárangur","bad_item":"bestunárangur","category":"compounding","subcategory":"un"}
+{"pairID":858,"good_item":"bölvunarþula","bad_item":"bölvunþula","category":"compounding","subcategory":"un"}
+{"pairID":859,"good_item":"einangrunarkyrrð","bad_item":"einangrunkyrrð","category":"compounding","subcategory":"un"}
+{"pairID":860,"good_item":"hnignunarlota","bad_item":"hnignunlota","category":"compounding","subcategory":"un"}
+{"pairID":861,"good_item":"auðgunarfasi","bad_item":"auðgunfasi","category":"compounding","subcategory":"un"}
+{"pairID":862,"good_item":"björgunarmiði","bad_item":"björgunmiði","category":"compounding","subcategory":"un"}
+{"pairID":863,"good_item":"blessunarkall","bad_item":"blessunkall","category":"compounding","subcategory":"un"}
+{"pairID":864,"good_item":"fækkunarfarsi","bad_item":"fækkunfarsi","category":"compounding","subcategory":"un"}
+{"pairID":865,"good_item":"könnunartakki","bad_item":"könnuntakki","category":"compounding","subcategory":"un"}
+{"pairID":866,"good_item":"eldingarlæti","bad_item":"eldinglæti","category":"compounding","subcategory":"ing"}
+{"pairID":867,"good_item":"sýkingarþreyta","bad_item":"sýkingþreyta","category":"compounding","subcategory":"ing"}
+{"pairID":868,"good_item":"hvatningarmúsík","bad_item":"hvatningmúsík","category":"compounding","subcategory":"ing"}
+{"pairID":869,"good_item":"steikingarmáti","bad_item":"steikingmáti","category":"compounding","subcategory":"ing"}
+{"pairID":870,"good_item":"snyrtingarstóll","bad_item":"snyrtingstóll","category":"compounding","subcategory":"ing"}
+{"pairID":871,"good_item":"aukningarleið","bad_item":"aukningleið","category":"compounding","subcategory":"ing"}
+{"pairID":872,"good_item":"blekkingarflón","bad_item":"blekkingflón","category":"compounding","subcategory":"ing"}
+{"pairID":873,"good_item":"byltingarfrasi","bad_item":"byltingfrasi","category":"compounding","subcategory":"ing"}
+{"pairID":874,"good_item":"eyðingarþrep","bad_item":"eyðingþrep","category":"compounding","subcategory":"ing"}
+{"pairID":875,"good_item":"fermingarkennsla","bad_item":"fermingkennsla","category":"compounding","subcategory":"ing"}
+{"pairID":876,"good_item":"brjálæðingshugsun","bad_item":"brjálæðinghugsun","category":"compounding","subcategory":"ingur"}
+{"pairID":877,"good_item":"búðingshræra","bad_item":"búðinghræra","category":"compounding","subcategory":"ingur"}
+{"pairID":878,"good_item":"jepplingshlíf","bad_item":"jepplinghlíf","category":"compounding","subcategory":"ingur"}
+{"pairID":879,"good_item":"pirringskippur","bad_item":"pirringkippur","category":"compounding","subcategory":"ingur"}
+{"pairID":880,"good_item":"róttæklingabull","bad_item":"róttæklingbull","category":"compounding","subcategory":"ingur"}
+{"pairID":881,"good_item":"ferningslausn","bad_item":"ferninglausn","category":"compounding","subcategory":"ingur"}
+{"pairID":882,"good_item":"fátæklingafé","bad_item":"fátæklingfé","category":"compounding","subcategory":"ingur"}
+{"pairID":883,"good_item":"helmingsbirta","bad_item":"helmingbirta","category":"compounding","subcategory":"ingur"}
+{"pairID":884,"good_item":"kræklingabakki","bad_item":"kræklingbakki","category":"compounding","subcategory":"ingur"}
+{"pairID":885,"good_item":"sjúklingabás","bad_item":"sjúklingbás","category":"compounding","subcategory":"ingur"}

@@ -1,0 +1,3 @@
+[submodule "training_tokenizer/word-acquisition-language-models"]
+	path = training_tokenizer/word-acquisition-language-models
+	url = https://github.com/tylerachang/word-acquisition-language-models.git

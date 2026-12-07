@@ -1,0 +1,36 @@
+# Core ML / training
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
+torchaudio==2.5.1+cu121
+transformers==4.56.2
+datasets==4.8.4
+trl==0.23.0
+accelerate==1.13.0
+tokenizers==0.22.1
+safetensors==0.7.0
+sentencepiece==0.2.1
+
+# HuggingFace Hub
+huggingface_hub==0.36.2
+
+# Experiment tracking
+wandb==0.25.1
+
+# Evaluation / analysis
+minicons==0.3.37
+scikit-learn==1.7.2
+scipy==1.15.3
+statsmodels==0.14.6
+lang2vec==1.1.2
+
+# Data / IO
+numpy==2.2.6
+pandas==2.3.3
+pyarrow==23.0.1
+openpyxl==3.1.5
+
+# Utilities
+fire==0.7.1
+tqdm==4.67.3
+einops==0.8.2
+matplotlib==3.10.9
